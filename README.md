@@ -107,7 +107,7 @@ when two actions want the same key and can reset one shortcut or all of them.
 *Library → Sources: every folder and file SPlowy watches, with track counts and
 the time of the last scan.*
 
-<img src="media/screenshots/fullscreen-player.png" alt="The SPlowy fullscreen player: large artwork and controls on the left, the live queue on the right, with the blurred artwork backdrop" width="900">
+<img src="media/screenshots/fullscreen-player.png" alt="The SPlowy fullscreen player: large artwork and controls on the left, the live queue on the right, with the artwork colour backdrop" width="900">
 
 *The fullscreen player: artwork, title, transport and progress on the left, the
 live queue on the right. Press **F11** to open it and **Esc** to leave.*
