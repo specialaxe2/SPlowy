@@ -37,8 +37,8 @@ installer, and it does not link to one.
 | macOS | Not available. Not announced. No release date. |
 | Linux | Not available. Not announced. No release date. |
 
-Please do not install SPlowy from any other site. Only this GitHub
-organization and this releases page are official.
+Please do not install SPlowy from any other site. Only this GitHub account and
+this releases page are official.
 
 ## What SPlowy is
 
@@ -123,7 +123,8 @@ current build on the development machine.
 
 ## Support the project
 
-SPlowy is free to use. If you want to help, the most useful things cost nothing:
+SPlowy needs no account and no subscription. If you want to help, the most
+useful things cost nothing:
 
 * Report a clear problem in [Issues](../../issues).
 * Suggest a feature you actually need, and say what you do today without it.

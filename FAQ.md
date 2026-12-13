@@ -39,9 +39,10 @@ No. Only x64 Windows is supported.
 
 ## Money and licensing
 
-### Is SPlowy free?
+### Do I need to pay to use SPlowy?
 
-SPlowy is free to use. No price, subscription or account is required.
+No price has been announced, and no payment page exists. SPlowy needs no account
+and no subscription. Voluntary contributions are optional and buy nothing.
 
 ### Is SPlowy open source?
 

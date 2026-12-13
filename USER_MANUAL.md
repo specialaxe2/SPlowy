@@ -145,8 +145,8 @@ picker is slow on a network share, or when you have the path on your clipboard.
   `mp3`, `flac`, `m4a`, `m4b`, `aac`, `ogg`, `oga`, `opus`, `wav`.
 * It stores the source in the library, so the music appears after a restart
   without adding it again.
-* It does **not** follow shortcuts, junctions or network locations that need a
-  separate sign-in.
+* A network location that needs a separate sign-in must be connected and signed
+  in through Windows before SPlowy can read it.
 
 ### Disabling and removing sources
 

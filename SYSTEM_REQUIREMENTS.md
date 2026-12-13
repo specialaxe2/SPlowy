@@ -11,9 +11,7 @@ supported, planned for a stated release, or available for download.
 | --- | --- |
 | Operating system | **Windows 10 version 2004 (build 19041) or later**, or **Windows 11** |
 | Architecture | **x64** (64-bit Intel or AMD). ARM64 is not supported. |
-| Graphics | Any GPU that supports DirectX 11 or later, with current drivers |
-| Display | 1280 × 720 or larger. The window adapts between a compact and a wide layout. |
-| Memory | 4 GB RAM or more recommended |
+| Display | 1280 × 720 or larger recommended. The window adapts between a compact and a wide layout. |
 | Free disk space | A small amount for the app (tens of MB) plus room for the artwork cache |
 | Audio output | Any Windows audio output device |
 

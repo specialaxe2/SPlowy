@@ -53,7 +53,8 @@ issue.
 
 ## Supporting the project voluntarily
 
-SPlowy is free to use. Help that costs nothing is the most useful help:
+SPlowy needs no account and no subscription. Help that costs nothing is the most
+useful help:
 
 * **Report** a clear problem, with steps.
 * **Suggest** a feature you actually need, and say what you do today without it.
