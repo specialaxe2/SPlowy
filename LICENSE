@@ -1,0 +1,38 @@
+SPlowy — copyright and licence
+==============================
+
+Copyright (c) 2026 specialaxe2. All rights reserved.
+
+SPlowy is a private, proprietary application. SPlowy is NOT open source.
+The application's source code is not published and is not licensed to anyone.
+
+This repository (SPlowy-Downloads) is the public home for SPlowy's download
+information, documentation, branding and support material.
+
+Permission is granted to:
+
+  * read this repository and its documentation;
+  * download an official SPlowy build from this repository's releases page;
+  * link to this repository and quote short passages of the documentation with
+    attribution.
+
+Permission is NOT granted to:
+
+  * copy, modify, republish or redistribute the application or any official
+    build, in whole or in part;
+  * use the SPlowy name, the green play mark or the branding to label a
+    modified build, or in any way that suggests another product is official;
+  * sell SPlowy or any build of it;
+  * remove or alter this notice.
+
+The documentation and images in this repository are provided "as is", without
+warranty of any kind. The application is provided under the terms that come with
+an official build.
+
+Third-party names and marks mentioned in the documentation belong to their
+owners. Mentions of MusicBrainz, the Cover Art Archive, Windows, Android, iOS,
+macOS or Linux describe compatibility or context only; they do not imply
+sponsorship or endorsement.
+
+Contact: open an issue in this repository's Issues tab. Do not send private
+information, signing certificates or private keys.
