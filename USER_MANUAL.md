@@ -6,33 +6,38 @@ This manual describes the Windows application, version 0.1.0 (build 6). No
 public installer has been published yet — the first public download is being
 prepared on the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases).
 
+New here? Start with [FIRST_STEPS.md](FIRST_STEPS.md) for a five-minute tour,
+then come back for the detail. If you want to know what a feature is *for* rather
+than where it lives, read [FEATURES.md](FEATURES.md).
+
 ---
 
 ## Contents
 
 1. [What SPlowy does](#1-what-splowy-does)
-2. [Starting SPlowy](#2-starting-splowy)
-3. [A tour of the window](#3-a-tour-of-the-window)
-4. [Adding your music](#4-adding-your-music)
-5. [Scanning and rescans](#5-scanning-and-rescans)
-6. [Library: Sources, Albums, Songs](#6-library-sources-albums-songs)
-7. [Playing music](#7-playing-music)
-8. [The queue](#8-the-queue)
-9. [Playlists](#9-playlists)
-10. [Albums](#10-albums)
-11. [Search, sort and filter](#11-search-sort-and-filter)
-12. [Gapless playback and crossfade](#12-gapless-playback-and-crossfade)
-13. [The equalizer](#13-the-equalizer)
-14. [The fullscreen player](#14-the-fullscreen-player)
-15. [Home](#15-home)
-16. [Settings reference](#16-settings-reference)
-17. [Keyboard shortcuts](#17-keyboard-shortcuts)
-18. [Where your data lives](#18-where-your-data-lives)
-19. [Online identification and privacy](#19-online-identification-and-privacy)
-20. [Errors and what they mean](#20-errors-and-what-they-mean)
-21. [Limits of this version](#21-limits-of-this-version)
-22. [Updating and removing SPlowy](#22-updating-and-removing-splowy)
-23. [Getting help](#23-getting-help)
+2. [Your first five minutes](#2-your-first-five-minutes)
+3. [Starting SPlowy](#3-starting-splowy)
+4. [A tour of the window](#4-a-tour-of-the-window)
+5. [Adding your music](#5-adding-your-music)
+6. [Scanning and rescans](#6-scanning-and-rescans)
+7. [Library: Sources, Albums, Songs](#7-library-sources-albums-songs)
+8. [Playing music](#8-playing-music)
+9. [The queue](#9-the-queue)
+10. [Playlists](#10-playlists)
+11. [Albums](#11-albums)
+12. [Search, sort and filter](#12-search-sort-and-filter)
+13. [Gapless playback and crossfade](#13-gapless-playback-and-crossfade)
+14. [The equalizer](#14-the-equalizer)
+15. [The fullscreen player](#15-the-fullscreen-player)
+16. [Home](#16-home)
+17. [Settings reference](#17-settings-reference)
+18. [Keyboard shortcuts](#18-keyboard-shortcuts)
+19. [Where your data lives](#19-where-your-data-lives)
+20. [Online identification and privacy](#20-online-identification-and-privacy)
+21. [Errors and what they mean](#21-errors-and-what-they-mean)
+22. [Limits of this version](#22-limits-of-this-version)
+23. [Updating and removing SPlowy](#23-updating-and-removing-splowy)
+24. [Getting help](#24-getting-help)
 
 ---
 
@@ -45,16 +50,32 @@ inside them, builds a library, and plays the files where they are.
 Three promises shape everything else:
 
 1. **Your files are yours.** SPlowy does not copy, move, rename, rewrite or
-   delete your music. The only file operations it performs are in its own
-   library database and its own artwork cache.
+   delete your music. The only files it writes are its own library database and
+   its own artwork cache.
 2. **It works offline.** No account, no login, no cloud, no telemetry. The
    optional online identification is off until you turn it on.
 3. **It tells the truth.** A feature the Windows build cannot do is shown as
    unavailable, with the reason, rather than as a button that fails.
 
+SPlowy is free to use, and it is intended to stay free. It has no account, no
+subscription and no adverts. Contributions are voluntary and unlock nothing.
+
 SPlowy runs on Windows only. There is no mobile, web or macOS version.
 
-## 2. Starting SPlowy
+## 2. Your first five minutes
+
+1. Open **SPlowy** from the Start menu.
+2. Select **Library** in the sidebar, then the **Sources** tab.
+3. Select **Add source** → **Choose music folder** and pick the folder that holds
+   your music.
+4. Wait while the source row shows progress. It ends with a track count.
+5. Open **Library → Songs**, or **Home**, and select a song to play it.
+6. Use **Space** to pause, **Ctrl + Q** to see the queue, and **F11** for the
+   fullscreen player.
+
+That is the whole app in six steps. Everything below is detail.
+
+## 3. Starting SPlowy
 
 Open **SPlowy** from the Start menu. A window titled **SPlowy** opens.
 
@@ -69,12 +90,16 @@ On startup, SPlowy:
    on. It is on by default.
 
 The first launch has no library. Go to **Library → Sources** and add music
-(section 4).
+(section 5).
 
 Closing the window closes the app and stops playback. SPlowy does not keep
 running in the background and does not add a notification-area icon.
 
-## 3. A tour of the window
+## 4. A tour of the window
+
+<img src="media/screenshots/home.png" alt="The SPlowy window: navigation sidebar on the left, Home with its three rows in the centre, the Now Playing panel on the right and the playback bar along the bottom" width="900">
+
+*The window on first run: sidebar, page, Now Playing panel and the playback bar.*
 
 The window has up to four parts.
 
@@ -93,16 +118,19 @@ replaced by a bottom navigation bar, so the centre of the window keeps a usable
 width.
 
 **Home Now Playing panel (right).** On Home only, a panel shows the current
-track. It can be collapsed and resized, and it steps aside automatically when
-the window is too narrow.
+track. It can be collapsed and resized, and it steps aside automatically when the
+window is too narrow.
 
 **The page (centre).** The selected destination.
 
-**Playback bar (bottom).** Always present. It shows the current cover, title and
-artist, and carries the transport controls. From it you can open the queue and
-the fullscreen player.
+**Playback bar (bottom).** Always present while something is queued. It shows the
+current cover, title and artist, and carries the transport controls. From it you
+can open the queue and the fullscreen player.
 
-## 4. Adding your music
+**Tip.** **Ctrl + 1** to **Ctrl + 5** move between Home, Search, Library,
+Playlists and Settings without using the sidebar.
+
+## 5. Adding your music
 
 Open **Library → Sources** and select **Add source**. You have three choices.
 
@@ -155,11 +183,12 @@ Each source row has a menu:
 * **Scan now** — run a scan immediately.
 * **Disable** — keep the source and its tracks, but skip it in scans.
 * **Enable** — include the source in scans again.
+* **Pin to library** / **Unpin from library** — keep a source at the top, or
+  release it.
 * **Remove** — forget the source and its index entries. **Your files are not
-  deleted.** Even when a delete option is requested, SPlowy refuses to touch
-  files it does not own.
+  deleted.** SPlowy refuses to touch files it does not own.
 
-## 5. Scanning and rescans
+## 6. Scanning and rescans
 
 A scan walks a source and compares what it finds with the library.
 
@@ -185,20 +214,25 @@ was already committed. The next scan continues from there.
 scanned when the app starts. You can turn this off in Settings, or use **F5** to
 scan on demand.
 
-## 6. Library: Sources, Albums, Songs
+## 7. Library: Sources, Albums, Songs
+
+<img src="media/screenshots/library.png" alt="The SPlowy Library on the Sources tab, listing music folders and single tracks with their track counts and scan times, and an Add source button at the top right" width="900">
+
+*Library → Sources: the list view, with the list/grid switch and Add source at the
+top right.*
 
 ### Sources tab
 
-The list of everything SPlowy scans. Each row shows the source name, its path,
+The list of everything SPlowy scans. Each row shows the source name, its type,
 its track count and, when relevant, how many tracks are missing. The menu holds
-scan, enable/disable and remove. **Add source** sits at the top right.
+scan, pin, enable/disable and remove. **Add source** sits at the top right.
 
 Sources can be shown as a list or as a grid. The choice is remembered.
 
 ### Albums tab
 
 Your **own** album collections. These are not releases read from tags; an album
-exists because you created it and added songs to it. See section 10.
+exists because you created it and added songs to it. See section 11.
 
 ### Songs tab
 
@@ -214,7 +248,7 @@ Every track in the library, with:
 A full page of results is shown as a full page rather than silently truncated;
 search or scroll to see more.
 
-## 7. Playing music
+## 8. Playing music
 
 Start playback by choosing a song, or by using a play control on a playlist,
 album or source.
@@ -227,6 +261,7 @@ and offers:
 * seek, by dragging the progress bar;
 * volume, from the Settings audio section or the volume shortcuts;
 * mute;
+* shuffle and repeat;
 * the queue;
 * the fullscreen player.
 
@@ -241,13 +276,17 @@ Behaviour worth knowing:
 * **Playback stops when the window closes.** Windows background playback is not
   supported in this version.
 * **Volume applies to SPlowy's playback session**, not to the whole system.
+* **Restart the current track** with **Ctrl + R** if you want it from the top.
 
 When a track has no album, the album field is simply absent. SPlowy does not
 invent "Unknown Album".
 
-## 8. The queue
+**Tip.** Mute is **Ctrl + M**. Volume is **Ctrl + Up** and **Ctrl + Down**, in
+steps, without opening Settings.
 
-Open the queue with the playback bar or **Ctrl + Q**.
+## 9. The queue
+
+Open the queue with the queue control on the playback bar, or **Ctrl + Q**.
 
 The queue is the ordered list of what will play. It shows the current item and
 everything after it. It follows the list you started playback from, and it is
@@ -259,7 +298,17 @@ what shuffle and repeat act on.
 * **Repeat one** replays the current track.
 * **Repeat all** wraps from the last item to the first.
 
-## 9. Playlists
+From the queue dialog you can:
+
+* select a row to jump to that song;
+* remove a row with its remove button — the song stays in your library;
+* press **Esc** to close.
+
+**Tip.** To **reorder** the queue, open the fullscreen player (**F11**) and drag
+a row by the handle on its right. The queue dialog is for looking and removing;
+the fullscreen player is for arranging.
+
+## 10. Playlists
 
 Open **Playlists** in the sidebar.
 
@@ -270,10 +319,11 @@ Select **New playlist**, type a name and confirm.
 ### Manage
 
 The playlist's menu offers **Rename**, **Change artwork**, **Edit description**,
-**Remove artwork** and **Delete**.
+**Remove artwork**, **Pin to library** and **Delete**.
 
 * **Change artwork** uses a Windows file picker. The chosen image is copied into
   SPlowy's artwork cache. Your original image is not modified.
+* **Edit description** adds a short note to the playlist, shown on its page.
 * **Delete** removes the playlist, not the songs. The music files and the songs
   in the library are untouched.
 
@@ -284,11 +334,16 @@ The playlist's menu offers **Rename**, **Change artwork**, **Edit description**,
 * Remove a song with its per-track menu inside the playlist. This removes it from
   the playlist only.
 
+### Reorder tracks
+
+Drag a row up or down inside the playlist. The new order is saved as the
+playlist's order.
+
 ### Play a playlist
 
 Open the playlist and use play, or **Shuffle**. The playlist becomes the queue.
 
-## 10. Albums
+## 11. Albums
 
 An album in SPlowy is a collection you build. It is not read from tags, so it can
 group a soundtrack, a live set, a best-of or anything else exactly as you want.
@@ -297,14 +352,18 @@ Open **Library → Albums**.
 
 * **New album** creates an empty collection with a name.
 * **Add songs** adds tracks from the library.
-* The album menu offers **Rename**, **Change artwork** and **Remove artwork**.
+* The album menu offers **Rename**, **Change artwork**, **Remove artwork**,
+  **Pin to library** and **Delete**.
 * Play an album to queue its tracks in order.
 * Remove a track from an album with its per-track menu; the song stays in the
   library.
 
 Albums appear on Home and in the library, and can be shown as a list or a grid.
 
-## 11. Search, sort and filter
+**Tip.** Use albums for *grouping* music that belongs together, and playlists for
+*ordering* music for a session. Both keep only references, never copies.
+
+## 12. Search, sort and filter
 
 **Search** has one field. It matches:
 
@@ -327,7 +386,9 @@ rest.
 * Filter by one genre, taken from the genres actually present in the library.
 * Ties are broken by track identity, so the order is stable between visits.
 
-## 12. Gapless playback and crossfade
+**Tip.** **Ctrl + F** puts the cursor in the search field from anywhere.
+
+## 13. Gapless playback and crossfade
 
 Both live in **Settings → Audio**. Both are available on Windows because the
 Windows audio path supports them.
@@ -337,6 +398,9 @@ Windows audio path supports them.
 Gapless means the next track starts without a silent gap. SPlowy prepares the
 next file while the current one is still playing. Turn it on or off with the
 switch, or **Ctrl + Shift + G**.
+
+Nothing is overlapped and nothing is added: the music simply continues from one
+file into the next. Use it for live albums, DJ sets and classical works.
 
 ### Crossfade
 
@@ -351,7 +415,19 @@ never cut or restarted. **Ctrl + Shift + C** toggles crossfade.
 Crossfade needs a second audio player for the overlap. If the audio engine cannot
 provide it, Settings says so instead of offering a length that would not work.
 
-## 13. The equalizer
+### Which one wins?
+
+If crossfade is set to a length above Off, it owns the track boundary. Turn
+crossfade off and gapless takes the boundary back. Gapless even says so in its own
+subtitle, so you are not left guessing why an album suddenly blends.
+
+| | Crossfade | Gapless |
+| --- | --- | --- |
+| Tracks overlap | Yes | No |
+| Silence is added | No | No |
+| Best for | Playlists, mixes | Live albums, continuous works |
+
+## 14. The equalizer
 
 Open **Settings → Audio → Equalizer**, or press **Ctrl + E** (or **Ctrl + Shift +
 E** to toggle it on and off).
@@ -359,10 +435,19 @@ E** to toggle it on and off).
 The equalizer has:
 
 * an **on/off switch**;
-* **20 bands**, in the AIMP band layout;
-* **AIMP presets**, loaded with their stored values;
+* **20 bands**, in the AIMP band layout, from 31.5 Hz to 22 kHz;
+* **25 AIMP presets**, loaded with their stored values;
 * a **preamp** in dB, applied ahead of the bands so a boost has room before it
   clips.
+
+Adjusting a band:
+
+1. Turn the equalizer on. The sliders stay read-only while it is off.
+2. Choose a preset if you want a starting curve, or start from flat.
+3. Drag a band slider. Each band moves between −15 dB and +15 dB.
+4. Watch the value above the slider; it shows the gain in dB.
+5. Use the preamp slider if a strong boost starts to distort, or if everything is
+   simply too loud.
 
 Changes apply to the audio that is already playing. Nothing reloads, the queue
 does not move, and the position is kept. Manual changes to the bands make the
@@ -371,23 +456,35 @@ preset read **Custom**.
 On a platform whose audio path cannot filter the signal, the page says so instead
 of showing sliders that do nothing. On Windows the equalizer is available.
 
-## 14. The fullscreen player
+**Tip.** There is no named "save my preset" control: your curve is stored as the
+current curve. Write down the band values if you want to rebuild a curve later.
+
+## 15. The fullscreen player
 
 Press **F11**, or use the expand control on the playback bar.
+
+<img src="media/screenshots/fullscreen-player.png" alt="The SPlowy fullscreen player: large artwork, title, artist, transport controls and progress on the left, the live queue with drag handles on the right" width="900">
+
+*The fullscreen player, with the queue beside the artwork.*
 
 The fullscreen player fills the screen with:
 
 * large artwork;
-* title, artist, album and genre;
-* the transport;
-* the live queue beside the artwork;
+* the track title and artist;
+* the transport, with repeat and shuffle;
+* the progress bar and its two times;
+* the live queue beside the artwork, with a drag handle on each row;
 * a backdrop of either **Blurred artwork** or **Artwork colour**.
 
-**Esc** returns to the normal window. The fullscreen player is a view of the same
-playback session, not a second player: the queue and the sound are the same ones
-the playback bar controls.
+**Esc** returns to the normal window. The exit button in the queue header does
+the same. The fullscreen player is a view of the same playback session, not a
+second player: the queue and the sound are the same ones the playback bar
+controls.
 
-## 15. Home
+**Tip.** On a narrow window the two halves stack and the page scrolls, so the
+queue is never squeezed out.
+
+## 16. Home
 
 Home is a starting point, not a second library. It has three rows, each with up
 to five items:
@@ -399,7 +496,10 @@ to five items:
 Select a card to open the playlist or album, or to play a song with its row as
 the queue. The Now Playing panel on the right shows the current track.
 
-## 16. Settings reference
+When a row is empty, it says why: no playlists yet, no albums yet, or add a
+source and scan it to fill the songs row.
+
+## 17. Settings reference
 
 ### Appearance
 
@@ -444,7 +544,7 @@ identification is turned on.
 All settings are stored in the library database, not in the Windows registry.
 They survive an update, a reinstall and an uninstall, along with the library.
 
-## 17. Keyboard shortcuts
+## 18. Keyboard shortcuts
 
 Every default shortcut, and how to change one:
 
@@ -465,7 +565,7 @@ they never take a key from another app. While you type in a search field, keys
 that a text field needs — Space, Ctrl + A, the arrow combinations — stay with the
 text field.
 
-## 18. Where your data lives
+## 19. Where your data lives
 
 | Data | Location |
 | --- | --- |
@@ -479,7 +579,7 @@ your music, which is still where you keep it.
 
 Uninstalling SPlowy does not remove these folders or your music.
 
-## 19. Online identification and privacy
+## 20. Online identification and privacy
 
 Off by default. Turn it on in **Settings → Library → Identify tracks online**.
 
@@ -519,7 +619,7 @@ everything except identification still works.
 
 See [PRIVACY.md](PRIVACY.md) for the full statement.
 
-## 20. Errors and what they mean
+## 21. Errors and what they mean
 
 SPlowy reports problems as one short sentence. The common ones:
 
@@ -535,20 +635,23 @@ SPlowy reports problems as one short sentence. The common ones:
 When a scan cannot finish, the tracks already found are kept and nothing is
 marked missing. A failure never deletes library data.
 
-## 21. Limits of this version
+More help is in [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
+
+## 22. Limits of this version
 
 * **Windows PC only.** No Android, iOS, macOS, Linux or web version exists.
 * **No background playback or media keys.** Closing the window stops playback.
 * **No output-device picker.** The Windows default output device is used.
 * **No writing tags.** Tags are read only.
 * **No acoustic fingerprinting.** Matching uses text.
+* **No named user equalizer presets.** A curve is stored as the current curve.
 * **No "Liked songs" screen.** Liked tracks are stored but not shown.
 * **No duplicate finder, conversion or CD ripping.**
 * **No automatic updates.**
 * **No cloud sync, account, sharing or store.**
 * **No public installer yet.** The first public download is being prepared.
 
-## 22. Updating and removing SPlowy
+## 23. Updating and removing SPlowy
 
 **Updating.** There is no automatic updater. When a newer version is published on
 the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases),
@@ -563,7 +666,7 @@ To remove the library data as well, close SPlowy and delete
 There is no promised update schedule. Release notes describe what changed; they
 do not promise when the next version arrives.
 
-## 23. Getting help
+## 24. Getting help
 
 * Read [TROUBLESHOOTING.md](TROUBLESHOOTING.md) first.
 * Check [FAQ.md](FAQ.md).

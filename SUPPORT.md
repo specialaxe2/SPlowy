@@ -5,6 +5,7 @@
 ## Where to get help
 
 * **Documentation first:**
+  * [FIRST_STEPS.md](FIRST_STEPS.md) — a five-minute start
   * [INSTALLATION.md](INSTALLATION.md) — install, update, uninstall
   * [USER_MANUAL.md](USER_MANUAL.md) — every screen and setting
   * [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — common problems
@@ -53,8 +54,8 @@ issue.
 
 ## Supporting the project voluntarily
 
-SPlowy needs no account and no subscription. Help that costs nothing is the most
-useful help:
+SPlowy is free to use, with no account and no subscription. Help that costs
+nothing is the most useful help:
 
 * **Report** a clear problem, with steps.
 * **Suggest** a feature you actually need, and say what you do today without it.

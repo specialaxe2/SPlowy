@@ -5,8 +5,8 @@
 <h1 align="center">SPlowy</h1>
 
 <p align="center">
-  <strong>A local-first music player for Windows PC.</strong><br>
-  Your music stays where it is. SPlowy only points at it.
+  <strong>Your own music, played the way you want it.</strong><br>
+  Free to use. No account. No subscription. Your files stay where they are.
 </p>
 
 <p align="center">
@@ -17,17 +17,113 @@
 
 ---
 
-## Download
+## Welcome to SPlowy 👋
 
-**SPlowy is currently available only for Windows PC. The first public download is being prepared.**
+SPlowy is a music player for the music you already own. You show it a folder, or
+a few files. It reads what is inside them and builds a library you can browse,
+search and play.
+
+That is the whole idea: **your music, from your disk, without a cloud, an
+account or a subscription.**
+
+> **SPlowy is currently available exclusively for Windows PC.** There is no
+> Android, iOS, macOS or Linux version, and none is announced.
+
+<img src="media/screenshots/home.png" alt="The SPlowy Home tab: All Playlists, All Albums and Run That Back rows, with the Now Playing panel on the right and the playback bar along the bottom" width="900">
+
+*Home: your playlists, your albums and the songs you played last, one click
+from the player.*
+
+### Three things SPlowy promises
+
+1. **Your files stay yours.** SPlowy does not copy, move, rename, rewrite or
+   delete your music. It points at it.
+2. **It works offline.** No login, no telemetry. The one online feature —
+   track identification — is off until you turn it on.
+3. **It tells the truth.** Anything the Windows build cannot do is shown as
+   unavailable, with the reason, instead of as a button that fails.
+
+## What makes SPlowy useful?
+
+* **It respects your collection.** No import step, no "managed library"
+  folder, no duplicates of your music on another drive.
+* **It is quick to search.** Title, artist, album and genre, matched as you type
+  and ignoring case and accents.
+* **It plays albums properly.** Gapless playback and crossfade are built in,
+  with fade lengths from 1 to 12 seconds.
+* **It lets you shape the sound.** A 20-band AIMP-style equalizer with 25
+  presets and a preamp, applied to the track that is already playing.
+* **It groups music your way.** Playlists and your own albums are yours to
+  name, describe and illustrate — not dictated by file tags.
+* **It stays quiet.** No ads, no upsell, no background service, no auto-update
+  that changes things under you.
+
+## Explore SPlowy's features
+
+### 🎵 Playback
+
+Play, pause and seek. Shuffle and repeat. A queue you can reorder. Gapless
+playback and crossfade for albums that should flow. A 20-band equalizer. A
+compact playback bar on every screen, and a fullscreen player with large
+artwork and the queue beside it.
+
+→ [Playback in the user manual](USER_MANUAL.md#8-playing-music) ·
+[Gapless and crossfade](USER_MANUAL.md#13-gapless-playback-and-crossfade) ·
+[Equalizer](USER_MANUAL.md#14-the-equalizer) ·
+[Fullscreen player](USER_MANUAL.md#15-the-fullscreen-player)
+
+### 📚 Your music library
+
+Add folder or file sources, browse every song, and build your own albums.
+Search across the whole library, sort by title, artist, album, genre or when
+you added a track, and filter by genre.
+
+→ [Adding your music](USER_MANUAL.md#5-adding-your-music) ·
+[Library](USER_MANUAL.md#7-library-sources-albums-songs) ·
+[Your albums](USER_MANUAL.md#11-albums) ·
+[Search, sort and filter](USER_MANUAL.md#12-search-sort-and-filter)
+
+### 🎨 Personalization
+
+Nine accent palettes, green by default, each built for light and dark. Your own
+artwork for playlists and albums. A description for every playlist.
+
+→ [Appearance settings](USER_MANUAL.md#17-settings-reference) ·
+[Playlists](USER_MANUAL.md#10-playlists) ·
+[Albums](USER_MANUAL.md#11-albums)
+
+### ⌨️ Keyboard shortcuts
+
+Every action has a shortcut, and every shortcut can be changed. SPlowy warns you
+when two actions want the same key and can reset one shortcut or all of them.
+
+→ [Full shortcut reference](KEYBOARD_SHORTCUTS.md) ·
+[Shortcuts in the manual](USER_MANUAL.md#18-keyboard-shortcuts)
+
+## See SPlowy in action
+
+<img src="media/screenshots/library.png" alt="The SPlowy Library tab on the Sources view, listing music folders and single tracks with their track counts and scan times" width="900">
+
+*Library → Sources: every folder and file SPlowy watches, with track counts and
+the time of the last scan.*
+
+<img src="media/screenshots/fullscreen-player.png" alt="The SPlowy fullscreen player: large artwork and controls on the left, the live queue on the right, with the blurred artwork backdrop" width="900">
+
+*The fullscreen player: artwork, title, transport and progress on the left, the
+live queue on the right. Press **F11** to open it and **Esc** to leave.*
+
+## Getting started
+
+**SPlowy is currently available only for Windows PC. The first public download
+is being prepared.**
 
 The official download page is:
 
 **<https://github.com/specialaxe2/SPlowy-Downloads/releases>**
 
-When a Windows installer is ready for public use, it will appear on that page.
-Until then, no public build exists. This repository does not contain an
-installer, and it does not link to one.
+There is no public build yet, and this repository does not contain an installer.
+When a signed Windows package is ready, it will appear on that page with release
+notes.
 
 | Platform | Status |
 | --- | --- |
@@ -37,64 +133,66 @@ installer, and it does not link to one.
 | macOS | Not available. Not announced. No release date. |
 | Linux | Not available. Not announced. No release date. |
 
-Please do not install SPlowy from any other site. Only this GitHub account and
-this releases page are official.
+Please install SPlowy only from the releases page above. No other site is
+official.
 
-## What SPlowy is
+Once a build is published, the first five minutes look like this:
 
-SPlowy is a desktop music player that builds a library from the music files you
-already own. You choose a folder (or one or more files). SPlowy reads the files,
-indexes them and plays them in place.
+1. Install SPlowy and open it from the Start menu.
+2. Go to **Library → Sources** and select **Add source**.
+3. Choose your music folder, or pick a few files.
+4. Open **Library → Songs** or **Home** and press play.
 
-* It **does not copy, move, rename or delete your music.**
-* It **does not need an account.**
-* It **does not send telemetry.**
-* It **works offline.** Online identification is optional and off by default.
+New to the app? Read [FIRST_STEPS.md](FIRST_STEPS.md) — a five-minute tour.
 
-Everything the app knows lives in a local SQLite database on your PC.
+## Frequently asked questions
 
-## Main features
+**Is SPlowy free?**
+Yes. SPlowy is free to use and will stay free. It needs no account and no
+subscription. Contributions are optional and unlock nothing.
 
-These features are implemented in the current Windows build:
+**Is SPlowy open source?**
+No. SPlowy is proprietary software. The application source is not published;
+this repository holds the download, documentation and support material.
 
-* **Library sources** — add a music folder, pick one or more files, or type a
-  path. Sources can be disabled or removed without touching the files.
-* **Incremental scan** — new files are added, changed files are re-read, deleted
-  files are marked missing, and a restored file is relinked in place.
-* **Embedded tags** — Title, Artist, Album and Genre are read from MP3, FLAC,
-  M4A/M4B, OGG, Opus and WAV files.
-* **Embedded cover art** — the front cover inside a file is cached on disk and
-  shown throughout the app.
-* **Playback** — queue, play/pause, seek, volume, next/previous, shuffle and
-  repeat off/one/all.
-* **Gapless playback and crossfade** — both are available on Windows, with
-  crossfade lengths from Off to 12 seconds.
-* **20-band equalizer** — AIMP presets, a preamp and manual bands, applied to
-  the audio while it plays.
-* **Search and sort** — search across Title, Artist, Album and Genre; sort by
-  Title, Artist, Album, Genre or Recently added; filter by genre.
-* **Playlists** — create, rename, describe, give artwork, add and remove songs,
-  and play a playlist as the queue.
-* **Albums** — your own collections, separate from tags, with their own name,
-  artwork and track list.
-* **Fullscreen player** — large artwork, the live queue and a blurred or
-  colour-derived backdrop.
-* **Keyboard control** — a full shortcut set that you can change, with conflict
-  detection and a one-click reset.
-* **Themes** — dark by default, nine accent palettes, optional system theme.
+**Does SPlowy copy or change my music?**
+No. It references your files in place and never writes to them. Tags are read
+only.
 
-SPlowy does **not** have a mobile app, a web player, cloud sync or a store. It
-does not support background playback or Windows media keys, and it says so in
-Settings instead of hiding it. See [FEATURES.md](FEATURES.md) for the full and
-honest list, including what is missing.
+**Which files can it play?**
+`mp3`, `flac`, `m4a`, `m4b`, `aac`, `ogg`, `oga`, `opus` and `wav`.
+
+**Does it work without internet?**
+Yes. It installs, scans and plays offline. Only the optional online
+identification contacts the network.
+
+**Can it keep playing when I close the window?**
+No. Closing the window ends playback. Background playback and the Windows media
+keys are not supported in this version.
+
+More answers in [FAQ.md](FAQ.md).
+
+## Support SPlowy 💚
+
+SPlowy needs no account and no subscription. If you want to help, the most
+useful things cost nothing:
+
+* Report a clear problem in [Issues](../../issues).
+* Suggest a feature you actually need, and say what you do today without it.
+* Tell other people about SPlowy if it works for you.
+
+Voluntary contributions are welcome. They buy no features, no priority support
+and no influence over what gets built. There is no promised update schedule. See
+[SUPPORT.md](SUPPORT.md).
 
 ## Documentation
 
 | Document | What it covers |
 | --- | --- |
+| [FIRST_STEPS.md](FIRST_STEPS.md) | A five-minute tour for a brand-new user |
+| [USER_MANUAL.md](USER_MANUAL.md) | Every screen, feature and setting, step by step |
+| [FEATURES.md](FEATURES.md) | What each feature is, why it helps and how to use it |
 | [INSTALLATION.md](INSTALLATION.md) | How to install, update and uninstall on Windows |
-| [USER_MANUAL.md](USER_MANUAL.md) | The complete guide to every screen and setting |
-| [FEATURES.md](FEATURES.md) | What works today, and what does not |
 | [KEYBOARD_SHORTCUTS.md](KEYBOARD_SHORTCUTS.md) | Every default shortcut and how to change it |
 | [SYSTEM_REQUIREMENTS.md](SYSTEM_REQUIREMENTS.md) | Windows version, hardware and disk use |
 | [TROUBLESHOOTING.md](TROUBLESHOOTING.md) | Common problems and their fixes |
@@ -111,7 +209,7 @@ lookups you turn on yourself. See [PRIVACY.md](PRIVACY.md).
 
 ## Project status
 
-SPlowy is an actively developed private project. Version 0.1.0 (build 6) is the
+SPlowy is a private, actively developed project. Version 0.1.0 (build 6) is the
 current build on the development machine.
 
 * There is **no public release yet.** The first Windows download is being
@@ -121,33 +219,8 @@ current build on the development machine.
 * The application source code is **not** published. This repository holds the
   download, documentation and support material only.
 
-## Support the project
-
-SPlowy needs no account and no subscription. If you want to help, the most
-useful things cost nothing:
-
-* Report a clear problem in [Issues](../../issues).
-* Suggest a feature you actually need, and say what you do today without it.
-* Tell other people about SPlowy if it works for you.
-
-Voluntary contributions are welcome once a payment method is published here.
-They are **voluntary**: they buy no features, no priority support and no
-influence over the roadmap. There is no subscription, and nothing is
-tax-deductible. No payment page exists yet; this file will name it when it does.
-
-## Licence and ownership
-
-SPlowy is a private, proprietary application. **SPlowy is not open source.** The
-application's source code is not distributed. This repository's text, logo and
-screenshots are © specialaxe2, all rights reserved, and are published so that
-users can read the documentation and download the app. See [LICENSE](LICENSE).
-
-"SPlowy", the green play mark and the name are part of the project's branding.
-Do not use them to label a modified build or to suggest that another product is
-official.
-
 ---
 
 <p align="center">
-  <sub>SPlowy — Windows PC only. Made for people who keep their own music.</sub>
+  <sub>SPlowy is proprietary software. See <a href="LICENSE">LICENSE</a>.</sub>
 </p>

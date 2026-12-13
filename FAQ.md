@@ -41,8 +41,8 @@ No. Only x64 Windows is supported.
 
 ### Do I need to pay to use SPlowy?
 
-No price has been announced, and no payment page exists. SPlowy needs no account
-and no subscription. Voluntary contributions are optional and buy nothing.
+No. **SPlowy is free to use and will stay free.** It needs no account and no
+subscription. Voluntary contributions are optional and buy nothing.
 
 ### Is SPlowy open source?
 
@@ -55,6 +55,11 @@ Voluntary contributions are welcome. They are genuinely optional and buy no
 features, no priority support and no influence over the roadmap. There is no
 subscription and nothing is tax-deductible. No payment page is published yet;
 [SUPPORT.md](SUPPORT.md) will name it if one exists.
+
+### Is SPlowy really free?
+
+Yes. SPlowy is free to use, with no account, no subscription and no adverts. It is
+intended to stay that way.
 
 ### Does the project promise regular updates?
 
@@ -82,7 +87,7 @@ unavailable.
 ### Where does SPlowy keep its library?
 
 In `Documents\slowy.sqlite`, with artwork in `Documents\SPlowy\artwork\`. See
-[USER_MANUAL.md](USER_MANUAL.md#18-where-your-data-lives).
+[USER_MANUAL.md](USER_MANUAL.md#19-where-your-data-lives).
 
 ### Can I move my library to another PC?
 

@@ -21,7 +21,8 @@ Check [SYSTEM_REQUIREMENTS.md](SYSTEM_REQUIREMENTS.md). You need:
 * Your music files somewhere on a local disk, an external drive or a network
   share.
 
-You do not need an account, a subscription or an internet connection.
+You do not need an account, a subscription or an internet connection. SPlowy is
+free to use and will stay free.
 
 ## 2. Where to get SPlowy
 
@@ -73,6 +74,8 @@ directly from the releases page instead of from an attachment.
 
 The first scan of a large collection can take a while. Later scans are
 incremental and skip files that have not changed.
+
+A shorter version of these steps is in [FIRST_STEPS.md](FIRST_STEPS.md).
 
 ## 5. Where SPlowy keeps its data
 
