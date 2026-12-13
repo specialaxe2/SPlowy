@@ -3,9 +3,10 @@
 **SPlowy is currently available exclusively for Windows PC.**
 
 This page is the shortest useful guide to SPlowy. It assumes you have installed
-the app already. There is no public installer yet — the first Windows download is
-being prepared on the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases) —
-so read this now and use it when the build arrives.
+the app already. The first public release, version 0.1.0 (build 6), is in final
+preparation: its installer will appear on the
+[releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases) when
+the release is published. Read this now and use it when the build arrives.
 
 ---
 

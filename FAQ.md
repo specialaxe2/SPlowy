@@ -7,11 +7,21 @@
 ### Is there a download yet?
 
 Not yet. **SPlowy is currently available only for Windows PC. The first public
-download is being prepared.**
+release, version 0.1.0 (build 6), is in final preparation.**
+
+The download is one Windows installer, `SPlowy_Setup_0.1.0_x64.exe` (about 16 MB,
+x64). It needs no administrator rights.
 
 The official page is
-<https://github.com/specialaxe2/SPlowy-Downloads/releases>. Nothing is published
-there yet, and this repository does not contain an installer.
+<https://github.com/specialaxe2/SPlowy-Downloads/releases>. The release is not
+published yet, so nothing is downloadable there until it is, and this repository
+does not contain an installer.
+
+**Will Windows warn me when I install it?**
+The installer has no code signature yet, so SmartScreen can show "Windows
+protected your PC" with **Unknown publisher**. Choose **More info**, then **Run
+anyway**. The SHA-256 checksum in the release notes lets you check that the file
+is the published one.
 
 ### Is there an Android or iPhone version?
 

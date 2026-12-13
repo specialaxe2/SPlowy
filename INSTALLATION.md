@@ -2,15 +2,13 @@
 
 **SPlowy is currently available exclusively for Windows PC.**
 
-> **No public installer exists yet.**
+> **The first public release is in final preparation and is not published yet.**
 >
-> **SPlowy is currently available only for Windows PC. The first public
-> download is being prepared.**
->
-> This guide describes the intended Windows installation. It does not link to a
-> build, and no file in this repository is installable. When a public installer
-> is ready, it will be published on the
-> [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases).
+> **SPlowy is currently available only for Windows PC.** The download is a single
+> Windows installer, `SPlowy_Setup_0.1.0_x64.exe`. It will appear on the
+> [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases) when
+> the release is published. Until then that page shows no download, and this
+> repository does not contain an installer.
 
 ## 1. Before you install
 
@@ -33,31 +31,40 @@ The only official download location is:
 Do not download SPlowy from a file-sharing site, a mirror or a search advert. A
 build from an unknown source can be changed by someone else.
 
-## 3. How the Windows install will work
+## 3. How the Windows install works
 
-SPlowy is prepared as a Windows app package (`.msix`). When the public package
-is published, the expected steps are:
+SPlowy is a Windows program file and a wizard. The steps are:
 
-1. Open the releases page and read the release notes for the newest version.
-2. Download the `.msix` file for Windows x64.
-3. Open the downloaded file.
-4. Confirm the Windows prompt and wait for the install to finish.
+1. Open the releases page and read the notes for version 0.1.0 (build 6).
+2. Download `SPlowy_Setup_0.1.0_x64.exe` (about 16 MB).
+3. Run the file. Windows asks nothing about an administrator password: the
+   default install is for your own user account.
+4. Choose **Install**. The wizard copies about 43 MB.
 5. Start **SPlowy** from the Start menu.
 
-The package is signed with a code-signing certificate, so Windows can check that
-it comes from the project and has not been altered. A package that shows an
-unknown publisher warning is not an official public build and should not be
-installed.
+The installer is **not code-signed yet**. Windows SmartScreen can therefore show
+"Windows protected your PC" with **Unknown publisher**. To continue, choose
+**More info**, then **Run anyway**. The SHA-256 checksum in the release notes is
+how you check that the file is the one published there:
 
-If your browser or mail provider warns about the file type, download it
-directly from the releases page instead of from an attachment.
+```
+certutil -hashfile SPlowy_Setup_0.1.0_x64.exe SHA256
+```
+
+If your browser asks before it keeps an `.exe`, confirm the download and then
+check the checksum.
 
 ### What the installer does
 
-* It adds SPlowy to the Start menu and to **Settings → Apps → Installed apps**.
-* It creates no desktop shortcut.
-* It does not open a browser, install a service, or add a startup entry.
-* It does not copy your music.
+* It installs SPlowy into `%LOCALAPPDATA%\Programs\SPlowy` by default. You can
+  choose another folder, or ask for an all-users install that needs an
+  administrator.
+* It adds **SPlowy** to the Start menu and to **Settings → Apps → Installed apps**.
+* It offers a desktop shortcut as an option. It is off by default.
+* It registers its own uninstaller.
+* It does not open a browser, install a service, add a startup entry, or change
+  file associations.
+* It does not copy your music and never writes to your library files.
 
 ## 4. First start
 
@@ -94,7 +101,7 @@ There is no automatic update service.
 
 1. Check the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases)
    when you want a newer version.
-2. Install the newer package. Windows replaces the old version in place.
+2. Run the newer installer. It replaces the old version in place.
 3. Your library is not reset: the database and the artwork cache live outside
    the application package and are reused.
 
@@ -131,14 +138,19 @@ See [TROUBLESHOOTING.md](TROUBLESHOOTING.md). Common causes:
 
 * The Windows version is older than 2004.
 * The download did not finish.
-* A security policy blocks app packages on a managed PC.
-* The package was blocked because it came from an unknown source.
+* A security policy blocks installers on a managed PC.
+* SmartScreen showed an unknown publisher warning and you chose not to continue.
 
 Do not disable security software or change system policies to force an install.
 Ask your administrator, or wait for a build that installs normally.
 
 ## 9. Development builds are not for public use
 
-Internal test builds may be signed with a project development certificate. Those
-builds are not published here, are not supported, and must not be redistributed.
-They exist only to test the app on the development machine.
+Development builds used while the app is being prepared are Windows app packages
+(`.msix`) signed with a project development certificate, or unpackaged builds
+started straight from the build folder. Those builds are not published here, are
+not supported, and must not be redistributed. They exist only to test the app on
+the development machine.
+
+The public installer is a separate, ordinary Windows `.exe` installer. It is
+**not** signed with the development certificate and has no code signature yet.

@@ -114,20 +114,21 @@ live queue on the right. Press **F11** to open it and **Esc** to leave.*
 
 ## Getting started
 
-**SPlowy is currently available only for Windows PC. The first public download
-is being prepared.**
+**SPlowy is currently available only for Windows PC. The first public release,
+version 0.1.0 (build 6), is in final preparation.**
 
 The official download page is:
 
 **<https://github.com/specialaxe2/SPlowy-Downloads/releases>**
 
-There is no public build yet, and this repository does not contain an installer.
-When a signed Windows package is ready, it will appear on that page with release
-notes.
+The download is one Windows installer file, `SPlowy_Setup_0.1.0_x64.exe` (about
+16 MB, x64). It needs no administrator rights and installs SPlowy into your own
+user account. The release is **not published yet**, so that page shows no
+download until it is. This repository does not contain an installer.
 
 | Platform | Status |
 | --- | --- |
-| **Windows PC (x64)** | The only platform SPlowy exists on. Public download in preparation. |
+| **Windows PC (x64)** | The only platform SPlowy exists on. Installer 0.1.0 (build 6) is being prepared for release. |
 | Android | Not available. Not announced. No release date. |
 | iOS | Not available. Not announced. No release date. |
 | macOS | Not available. Not announced. No release date. |
@@ -212,8 +213,8 @@ lookups you turn on yourself. See [PRIVACY.md](PRIVACY.md).
 SPlowy is a private, actively developed project. Version 0.1.0 (build 6) is the
 current build on the development machine.
 
-* There is **no public release yet.** The first Windows download is being
-  prepared.
+* The first release, version 0.1.0 (build 6), is in **final preparation**. It is
+  not published yet.
 * There is **no update schedule.** The project does not promise regular
   releases, and this page will not pretend otherwise.
 * The application source code is **not** published. This repository holds the
