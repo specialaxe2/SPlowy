@@ -1,19 +1,21 @@
 # SPlowy — troubleshooting
 
-**SPlowy is currently available exclusively for Windows PC.**
-
-No public installer exists yet. If you are reading this before the first public
-release, most install problems cannot apply to you, because there is nothing
-official to install. **SPlowy is currently available only for Windows PC. The
-first public download is being prepared.**
+SPlowy is available for **Windows PC** and **Android**. Most problems on this
+page are the same on both platforms; Android-only problems are in the
+[Android section](#android).
 
 ## First, check the basics
 
-* Windows 10 version 2004 (build 19041) or later, or Windows 11, x64.
+* **Windows:** Windows 10 version 2004 (build 19041) or later, or Windows 11,
+  x64.
+* **Android:** Android 7.0 (API 24) or later, and the APK that matches the
+  device processor (`arm64-v8a` for almost all phones, or the universal APK if
+  you are not sure).
 * The app was downloaded from
   <https://github.com/specialaxe2/SPlowy-Downloads/releases> and nowhere else.
 * The download finished. A partial file does not install.
-* The music is on a disk or share that is connected and readable.
+* The music is on a disk, share or Android folder that is connected and
+  readable, and SPlowy has been allowed to read it.
 
 ## Installation
 
@@ -209,15 +211,92 @@ first, because a rescan is safe but the cause matters.
 
 Your music files are unaffected by this.
 
+## Android
+
+### Android says the APK cannot be installed from this source
+
+This is Android's normal protection for apps outside the Play Store. Open the
+browser or file manager that holds the APK, allow **Install unknown apps** for
+that app only (usually **Settings → Apps → Special app access → Install unknown
+apps**), then tap the APK again. Turn the setting back off afterwards if you do
+not need it. Do not disable Google Play Protect or your phone's security
+warnings.
+
+### Google Play Protect warns about the app
+
+SPlowy is not distributed through Google Play and the APK is self-signed, so the
+warning is expected for an APK from outside the store. Install only if you
+downloaded the file from the official releases page and its SHA-256 checksum
+matches the release notes. If the checksum does not match, delete the file and
+download it again. Never disable Play Protect to force an install.
+
+### The install fails with "App not installed" or a signature conflict
+
+This can happen when an older build with a different signing key is already
+installed. Uninstall the old SPlowy first, then install the new APK. Uninstalling
+removes the app's library database and settings; your music files are not
+touched.
+
+### Android says "No readable audio files" after I add a folder
+
+Check that the folder contains supported files (`mp3`, `flac`, `m4a`, `m4b`,
+`aac`, `ogg`, `oga`, `opus`, `wav`). In the Android file picker, open the folder
+that holds the music and tap **Use this folder**, then **Allow**. Adding the
+parent of a folder usually works too, because subfolders are included. If the
+folder is on an SD card or USB drive, make sure the drive is connected.
+
+### Tracks from my folder are shown as missing
+
+Android may have lost access to the folder, or the folder may have moved. Check
+that the folder still exists, then remove the source and add it again with
+**Library → Sources → Add source**. Your playlists stay intact.
+
+### No media notification on Android 13 or later
+
+Android 13 and later needs the notification permission for the media
+notification. SPlowy asks once, the first time you start playback. If you denied
+it, playback still works, but the notification is hidden. Allow it in
+**Settings → Apps → SPlowy → Notifications**.
+
+### Playback stops in the background or when the screen locks
+
+Check that your phone's battery settings do not force-stop SPlowy. Some phones
+put apps to sleep aggressively: open **Settings → Apps → SPlowy → Battery** and
+choose **Unrestricted** or the closest option. Also check that no other app is
+keeping audio focus (a video, a call or a voice assistant).
+
+### No sound on Android
+
+* Check the phone's media volume, not the ring volume.
+* Check SPlowy's own volume in **Settings → Audio**.
+* Check Bluetooth or headphones: Android sends sound to the connected device.
+* Check that the file plays in another app.
+
+### Equalizer, crossfade or gapless does not seem to do anything on Android
+
+Check the capabilities panel at the top of **Settings → Audio**; features the
+audio path cannot support are listed there with the reason. Turn gapless or
+crossfade on in **Settings → Audio**. Crossfade and gapless apply at the next
+track boundary; they do not change the track playing now. On very short tracks the boundary can be too close for a full crossfade.
+If the equalizer is reported unavailable, restart the app.
+
+### I want to start over on Android
+
+Uninstall SPlowy, then install the APK again. Uninstalling clears the library
+database, playlists, settings and artwork cache. Your music files stay where
+they are. Add your music folder again after reinstalling.
+
 ## Reporting a problem
 
 Open an issue in [Issues](../../issues) and include:
 
 * the SPlowy version from **Settings → About**;
-* your Windows version (from `winver`);
+* your platform: your Windows version (from `winver`), or your Android version
+  and device model;
 * what you did, what you expected, what happened;
 * the exact error text, copied if possible;
-* whether the file is local, on a USB drive or on a network share.
+* whether the file is local, on a USB drive or on a network share, or which
+  Android folder you picked.
 
 Do not attach music files, personal documents or your library database. A
 description is enough.

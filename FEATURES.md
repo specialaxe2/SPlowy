@@ -1,6 +1,9 @@
 # SPlowy features, explained
 
-**SPlowy is currently available exclusively for Windows PC.**
+SPlowy is available for **Windows PC** (0.1.0, build 6) and **Android** (0.2.0,
+build 7). Most features work the same on both. This guide names the platform
+whenever something differs, and section **G** lists what each platform does
+not do.
 
 This guide explains every feature of SPlowy the same way, so you can read only
 the parts you need:
@@ -19,7 +22,8 @@ the key list only? See [KEYBOARD_SHORTCUTS.md](KEYBOARD_SHORTCUTS.md).
 ## Contents
 
 * **A.** Playback: play and pause, crossfade, gapless, equalizer, queue,
-  shuffle and repeat, the playback bar, the fullscreen player
+  shuffle and repeat, the playback bar, the fullscreen player, Android
+  background playback
 * **B.** Music library: sources, songs, albums, search, missing files,
   optional online identification
 * **C.** Playlists
@@ -73,6 +77,9 @@ Crossfade is not a pause-and-start; it is a deliberate blend of two tracks.
 **Why you would use it.** It removes the abrupt edge between songs in a mix, a
 party playlist or a long listening session where the silence between tracks
 breaks the mood.
+
+**Available on.** Windows and Android. On Windows and Android both, crossfade is
+off by default and can be set from Off to 12 seconds.
 
 **How to use it.**
 
@@ -566,7 +573,11 @@ neutral interface.
 
 ---
 
-## E. Keyboard shortcuts ⌨️
+## E. Keyboard shortcuts ⌨️ (Windows)
+
+**Platform.** Keyboard shortcuts are a Windows feature. Android is driven by
+touch controls and the system media buttons; the shortcut page in Settings is
+designed for a physical keyboard.
 
 **Why shortcuts help.** Playback, page changes and audio modes are a key press
 away, without reaching for the mouse or leaving the screen you are on.
@@ -607,7 +618,7 @@ Settings is a single page with five sections.
 | Setting | What it does |
 | --- | --- |
 | **Palette** | Nine accent colours; green is the default |
-| **Follow system theme** | Uses the Windows light or dark preference; off by default |
+| **Follow system theme** | Uses the system light or dark preference; off by default |
 
 ### Audio
 
@@ -638,47 +649,102 @@ and gives the reason for anything it cannot do. Then:
 
 ### About
 
-Shows the version (0.1.0, build 6), a short statement that SPlowy is a local
+Shows the version (`0.1.0 (build 6)` on Windows, `0.2.0 (build 7)` on Android), a short statement that SPlowy is a local
 library first, and a short statement that nothing leaves the device unless you
 turn on online identification.
 
-Settings are stored in the library database, not in the Windows registry, so they
-survive an update and a reinstall. The full reference, with defaults, is in
+Settings are stored in the library database, not in the Windows registry, so on
+Windows they survive an update and a reinstall. On Android they stay across
+updates installed over the existing app and are removed when you uninstall it. The full reference, with defaults, is in
 [USER_MANUAL.md](USER_MANUAL.md#17-settings-reference).
 
 ---
 
+### Background playback and system controls (Android)
+
+**What it is.** On Android, SPlowy keeps playing when you leave the app, lock the
+screen or turn the screen off. The system shows a media notification and
+lock-screen controls.
+
+**What it does in SPlowy.** A media notification shows the current cover, title
+and artist, with previous, play/pause and next controls. The same controls
+appear on the lock screen and on the media panel. Headphone and Bluetooth media
+buttons control playback while the app is running and the media session is
+active. Audio pauses when another app takes over sound (a call, a video, a voice
+assistant) and resumes when the interruption ends unless the other app keeps the
+focus. A short notification sound ducks SPlowy's volume briefly instead of
+pausing it. Unplugging headphones pauses playback, as Android apps are expected
+to do.
+
+**Why you would use it.** You can put the phone in your pocket and keep
+listening, or pause and skip from your headphones without unlocking the phone.
+
+**How to use it.** Start playing a song, then press Home or lock the screen. Pull
+down the notification shade to see the media notification.
+
+**Android 13 and later:** Android asks for notification permission the first
+time you start playback. Allow it to see the media notification. If you deny it,
+playback still works without the notification. You can change it later in
+**Settings → Apps → SPlowy → Notifications**.
+
+**Windows:** background playback, Windows media keys and system media controls
+are **not** supported. Closing the window stops playback.
+
+**Verified or not.** On Android, background playback, the media notification,
+notification buttons, media-key events and audio focus were exercised in the
+Android emulator used during development (Android 12, API 32). Behaviour on a
+physical phone — particularly Bluetooth headsets, lock-screen rendering and
+screen-off playback — was not tested on real hardware before this release.
+
 ## G. What SPlowy does not do
 
-These are real limits of the current Windows build, not a list of promises:
+These are real limits of the current releases, not a list of promises.
 
-* **No Android, iOS, macOS, Linux or web version.** Windows PC only.
-* **No background playback.** Closing the window ends playback.
-* **No Windows media keys or system media controls.**
-* **No output-device picker.** SPlowy uses the Windows default output device.
-* **No writing tags to files.**
-* **No acoustic fingerprinting.** Matching is by text.
+### Both platforms
+
+* **No iPhone, iPad, macOS, Linux or web version.** Available for Windows PC
+  and Android only.
+* **No writing tags to files.** Tags are read; SPlowy never writes them.
+* **No acoustic fingerprinting.** Online identification matches by text.
 * **No named user equalizer presets.** You can build a curve, but not save it
   under your own preset name.
 * **No "Liked songs" screen.** Liked tracks are stored but not shown.
 * **No duplicate finder, conversion or CD ripping.**
 * **No cloud library, account, sync or sharing.**
 * **No automatic updates.**
-* **No public installer yet.** The first Windows download is being prepared on
-  the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases).
+* **No MediaStore scanning on Android.** Android music is added through the
+  system file picker (Storage Access Framework).
+
+### Windows only
+
+* **No background playback.** Closing the window ends playback.
+* **No Windows media keys or system media controls.**
+* **No output-device picker.** SPlowy uses the Windows default output device.
+* **Android is driven by touch and system media buttons:** the keyboard
+  shortcut page is designed for a physical keyboard.
+
+### Android only
+
+* **No keyboard shortcuts.** Android uses touch controls and system media
+  buttons.
+* **Use the Android file picker for music.** The **Enter a path** option exists, but Android 10 and later can block plain file paths in shared storage; the folder and file pickers are the reliable way to add music.
 
 ## H. How these descriptions were checked
 
 Every feature above was checked against the SPlowy source code: the screens,
 their controls, the settings they write and the constants behind them, such as
 the 20 equalizer bands, the 25 presets, the ±15 dB range and the crossfade
-lengths.
+lengths. The Android features were also exercised on an Android 12 emulator
+(API 32): playback, queue, playlists, equalizer, 12-second crossfade, gapless
+playback, audio focus, media buttons, notification controls and background
+playback.
 
-The promotional screenshots were taken from the running Windows app. The
-documentation itself was written by reading the code, not by clicking through a
-public release — there is no public release yet. Where a behaviour could not be
-established from the code, it is not described here.
+The promotional screenshots in this repository were taken from the running
+Windows app. Where an Android behaviour could not be verified on hardware —
+physical Bluetooth headsets and headphone buttons, real lock-screen rendering,
+screen-off playback and the Android 13+ notification permission prompt — this
+page says so instead of claiming it.
 
 If something behaves differently from this page, that is a bug. Report it in
-[Issues](../../issues) with your version, your Windows version and the steps that
-show the problem.
+[Issues](../../issues) with your version, your platform and the steps that show
+the problem.

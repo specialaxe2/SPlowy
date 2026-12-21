@@ -1,63 +1,74 @@
 # SPlowy — release information
 
-**SPlowy is currently available exclusively for Windows PC.**
+SPlowy is available for **Windows PC** and **Android**.
 
-## Current status
+The official downloads are on the releases page:
 
-**SPlowy is currently available only for Windows PC. Version 0.1.0 (build 6) is
-in final preparation and is not published yet.**
+**<https://github.com/specialaxe2/SPlowy-Downloads/releases>**
 
-* There is **no public release** yet. The 0.1.0 release exists as a draft and is
-  not visible to the public until it is published.
-* The download will be **`SPlowy_Setup_0.1.0_x64.exe`** — 16,655,277 bytes, x64,
-  built with Inno Setup, **unsigned**.
-* SHA-256:
-  `3C98DC01BB2375BFE6FF92E43EA72F60A5A52F7EC71A42465E0EB3E2FC15D2B6`
-* The download page is
-  <https://github.com/specialaxe2/SPlowy-Downloads/releases>. It shows the file
-  when the release is published.
-* This repository contains documentation and support material only. It does not
-  contain a build.
+## Current publicly available releases
 
-An unverified development build will not be uploaded. A public download appears
-only when the build is suitable for other people to install.
+| Platform | Release | Version | Download |
+| --- | --- | --- | --- |
+| Windows PC (x64) | [v0.1.0](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.1.0) | 0.1.0 (build 6) | `SPlowy_Setup_0.1.0_x64.exe` |
+| Android | [v0.2.0-android](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android) | 0.2.0 (build 7) | `SPlowy_0.2.0_android-arm64-v8a.apk`, `SPlowy_0.2.0_android-armeabi-v7a.apk`, `SPlowy_0.2.0_android-universal.apk` |
 
-## Version numbering
+This repository contains documentation and support material only. It does not
+contain a build; the files are attached to the releases page.
 
-SPlowy uses `major.minor.patch+build`. The version in the app's **Settings →
-About** is shown as `0.1.0 (build 6)`, which corresponds to `0.1.0+6` in the
-build configuration.
-
-The installer carries a four-part file version derived from the same numbers
-(`0.1.0+6` → `0.1.0.6`). The installed program appears in **Settings → Apps** as
-**SPlowy 0.1.0**. A newer installer replaces an older one in place.
-
-## Development build
+## Windows release v0.1.0
 
 | Item | Value |
 | --- | --- |
 | Version | 0.1.0 (build 6) |
-| Stage | Development build, not published |
 | Platform | Windows PC x64 |
-| Distribution | None. Internal testing only. |
-| Public installer | `SPlowy_Setup_0.1.0_x64.exe`, unsigned, prepared for release |
+| File | `SPlowy_Setup_0.1.0_x64.exe` |
+| Size | 16,655,277 bytes (about 16 MB) |
+| SHA-256 | `3C98DC01BB2375BFE6FF92E43EA72F60A5A52F7EC71A42465E0EB3E2FC15D2B6` |
+| Signing | Unsigned installer |
+| Download | <https://github.com/specialaxe2/SPlowy-Downloads/releases/download/v0.1.0/SPlowy_Setup_0.1.0_x64.exe> |
 
-The development build is signed with a project development certificate for local
-testing. That certificate is not a public code-signing identity. Anything signed
-with it is unsuitable for public distribution and must not be shared as an
-official download.
+The Windows release stays available and unchanged when newer releases are
+published.
 
-Do not redistribute this build, and do not treat it as a preview release.
+## Android release v0.2.0-android
 
-## What a public release will include
+| Item | Value |
+| --- | --- |
+| Version | 0.2.0 (build 7) |
+| Application ID | `com.specialaxe2.slowy` |
+| Platform | Android 7.0 (API 24) or later |
+| Target SDK | 36 |
+| File (recommended, arm64-v8a) | `SPlowy_0.2.0_android-arm64-v8a.apk` |
+| Size (arm64-v8a) | 31,640,138 bytes (31.6 MB) |
+| SHA-256 (arm64-v8a) | `b0f01d0be9c574246016fdea5a342e14ad0c7ebd3f83e7e85690cd828f9d3c89` |
+| File (older 32-bit devices, armeabi-v7a) | `SPlowy_0.2.0_android-armeabi-v7a.apk` |
+| Size (armeabi-v7a) | 29,409,684 bytes (29.4 MB) |
+| SHA-256 (armeabi-v7a) | `8f99307f2bcb6441e73c374fbb1e9c4f6debb5c43e92bbc267771eb2bf53b23c` |
+| File (all devices, universal) | `SPlowy_0.2.0_android-universal.apk` |
+| Size (universal) | 91,124,735 bytes (91.1 MB) |
+| SHA-256 (universal) | `8045fcdd131454bc3864c5fd003d2693aae9ab9efd2a0c23fb058d682a9f4042` |
+| Build date | 2026-12-20 19:46-19:50 (local build machine time) |
+| Signing | Self-signed development key |
+| Download page | <https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android> |
 
-When the first public build is published, its release notes will state:
+Which file to choose: use the **arm64-v8a** APK on almost every Android phone.
+Use **armeabi-v7a** on older 32-bit phones. Use the **universal** APK if you do
+not know your device type or use an emulator. See
+[INSTALLATION.md](INSTALLATION.md#android-installation).
 
-* the version number and build;
-* the Windows versions it was tested on;
-* the known limitations of that build;
-* how to install, update and uninstall it;
-* the checksum or signature information needed to verify the download.
+## Version numbering
+
+SPlowy uses `major.minor.patch+build`. The version in the app's **Settings →
+About** is shown as `0.2.0 (build 7)` on Android and `0.1.0 (build 6)` on
+Windows. Windows and Android are released separately.
+
+## Release history
+
+| Date | Platform | Tag | Version | Notes |
+| --- | --- | --- | --- | --- |
+| 2026-12-13 | Windows PC (x64) | `v0.1.0` | 0.1.0 (build 6) | First public Windows release |
+| 2026-12-21 | Android | `v0.2.0-android` | 0.2.0 (build 7) | First public Android release |
 
 ## No schedule
 
@@ -69,19 +80,14 @@ notes describe what changed in a build that exists; they do not forecast.
 
 | Platform | Status |
 | --- | --- |
-| Windows PC (x64) | The only platform SPlowy exists on |
-| Android | Not available, not announced, no release date |
-| iOS | Not available, not announced, no release date |
+| Windows PC (x64) | Public, v0.1.0 (build 6) |
+| Android | Public, v0.2.0 (build 7) |
+| iPhone, iPad, iOS | Not available, not announced, no release date |
 | macOS | Not available, not announced, no release date |
 | Linux | Not available, not announced, no release date |
-
-## Release history
-
-No public release has been made. This section will list public versions only,
-with their real dates. It is empty on purpose.
 
 ## Related documents
 
 * [INSTALLATION.md](INSTALLATION.md)
 * [SYSTEM_REQUIREMENTS.md](SYSTEM_REQUIREMENTS.md)
-* [CHANGELOG policy: release notes are published with each public build]
+* [FAQ.md](FAQ.md)

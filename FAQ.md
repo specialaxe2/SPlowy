@@ -1,42 +1,53 @@
 # SPlowy — frequently asked questions
 
-**SPlowy is currently available exclusively for Windows PC.**
+SPlowy is available for **Windows PC** and **Android**.
 
 ## Download and platforms
 
-### Is there a download yet?
+### Where do I download SPlowy?
 
-Not yet. **SPlowy is currently available only for Windows PC. The first public
-release, version 0.1.0 (build 6), is in final preparation.**
+From the official releases page only:
 
-The download is one Windows installer, `SPlowy_Setup_0.1.0_x64.exe` (about 16 MB,
-x64). It needs no administrator rights.
+**<https://github.com/specialaxe2/SPlowy-Downloads/releases>**
 
-The official page is
-<https://github.com/specialaxe2/SPlowy-Downloads/releases>. The release is not
-published yet, so nothing is downloadable there until it is, and this repository
-does not contain an installer.
+* **Windows PC:** `SPlowy_Setup_0.1.0_x64.exe` (about 16 MB, x64), release
+  **v0.1.0**. It needs no administrator rights.
+* **Android:** an APK from release **v0.2.0-android**, version 0.2.0 (build 7).
+  Use `SPlowy_0.2.0_android-arm64-v8a.apk` on almost every phone, or
+  `SPlowy_0.2.0_android-universal.apk` if you are not sure which file your
+  device needs.
 
-**Will Windows warn me when I install it?**
+The release notes list the size and SHA-256 checksum of every file.
+
+### Will Windows warn me when I install it?
+
 The installer has no code signature yet, so SmartScreen can show "Windows
-protected your PC" with **Unknown publisher**. Choose **More info**, then **Run
-anyway**. The SHA-256 checksum in the release notes lets you check that the file
-is the published one.
+protected your PC" with **Unknown publisher**. Check that the file came from the
+official release and that its SHA-256 matches the release notes, then choose
+**More info** and **Run anyway**. Do not disable security software.
 
-### Is there an Android or iPhone version?
+### Will Android warn me when I install the APK?
 
-No. There is no Android version, no iOS version and no mobile version of any
-kind. None is announced and no release date exists.
+Yes. SPlowy is not on Google Play, so Android requires you to allow installation
+from the browser or file manager you used to download the APK. Android may also
+show a Play Protect warning. Allow the install only after you checked that the
+file came from the official releases page and its SHA-256 matches the release
+notes. Do not disable Google Play Protect. See
+[INSTALLATION.md](INSTALLATION.md#android-installation).
+
+### Is there an iPhone or iPad version?
+
+No. There is no iOS or iPadOS version and none is announced.
 
 ### Is there a macOS or Linux version?
 
-No. SPlowy is a Windows PC application. There is no macOS version, no Linux
-version and no web version. None is announced.
+No. SPlowy is available for Windows PC and Android only. There is no macOS
+version, no Linux version and no web version.
 
 ### Will there be other platforms later?
 
 Unknown. This project does not announce future platforms and does not publish
-dates. Do not plan around a mobile or macOS release.
+dates.
 
 ### Can I use SPlowy on Windows 7, 8 or 8.1?
 
@@ -46,6 +57,11 @@ on a 64-bit PC. See [SYSTEM_REQUIREMENTS.md](SYSTEM_REQUIREMENTS.md).
 ### Does SPlowy run on ARM Windows or 32-bit Windows?
 
 No. Only x64 Windows is supported.
+
+### Which Android versions does SPlowy support?
+
+Android 7.0 (API 24) or later. The APK targets Android SDK 36. It is built for
+arm64-v8a, armeabi-v7a and x86_64; the universal APK includes all three.
 
 ## Money and licensing
 
@@ -66,11 +82,6 @@ features, no priority support and no influence over the roadmap. There is no
 subscription and nothing is tax-deductible. No payment page is published yet;
 [SUPPORT.md](SUPPORT.md) will name it if one exists.
 
-### Is SPlowy really free?
-
-Yes. SPlowy is free to use, with no account, no subscription and no adverts. It is
-intended to stay that way.
-
 ### Does the project promise regular updates?
 
 No. There is no update schedule, no monthly build and no promised date for the
@@ -83,6 +94,10 @@ next version. See [RELEASES.md](RELEASES.md).
 No. SPlowy references files where they are. It does not copy, move, rename,
 rewrite or delete them.
 
+On Android, SPlowy reads the folder or files you pick with the Android file
+picker. It keeps that permission across restarts so it can find your music
+again. It does not scan your whole storage.
+
 ### Does SPlowy change my tags?
 
 No. Tags are read only. The "Write tags to files" setting is shown as
@@ -90,33 +105,34 @@ unavailable.
 
 ### What file types does SPlowy play?
 
-`mp3`, `flac`, `m4a`, `m4b`, `aac`, `ogg`, `oga`, `opus`, `wav`.
-
-`.aac` files play, but their tags are not read, so they stay untagged.
+`mp3`, `flac`, `m4a`, `m4b`, `aac`, `ogg`, `oga`, `opus`, `wav` on both Windows
+and Android. `.aac` files play, but their tags are not read, so they stay
+untagged.
 
 ### Where does SPlowy keep its library?
 
-In `Documents\slowy.sqlite`, with artwork in `Documents\SPlowy\artwork\`. See
-[USER_MANUAL.md](USER_MANUAL.md#19-where-your-data-lives).
+* **Windows:** `Documents\slowy.sqlite`, with artwork in
+  `Documents\SPlowy\artwork\`.
+* **Android:** in the app's private storage. Android removes it when you
+  uninstall the app.
 
-### Can I move my library to another PC?
+See [USER_MANUAL.md](USER_MANUAL.md#19-where-your-data-lives).
 
-Yes, in principle: with SPlowy closed, copy `Documents\slowy.sqlite` and
-`Documents\SPlowy\` to the same paths on the other PC. The database stores the
-paths of your music as they were on the first PC, so if the files live somewhere
-else on the new PC, expect to rescan or relink them. This has not been tested
-across two PCs for the public build.
+### What happens if I delete or move a music file?
 
-### What happens if I delete a music file?
-
-The next scan marks its track as missing. The track is not removed from playlists
-or history. If the file returns, SPlowy relinks it in place.
+The next scan marks its track as missing. The track is not removed from
+playlists or history. If the file returns, SPlowy relinks it in place. On
+Android, if you remove the folder permission, the tracks from that folder are
+shown as missing until you add the folder again.
 
 ### Does SPlowy work with a network share or an external drive?
 
-It can reference files on either, in place. If the drive or share is not
-connected at startup, those tracks are reported as missing rather than deleted.
-Very large network shares can make scans slow.
+On Windows it can reference files on either, in place. If the drive or share is
+not connected at startup, those tracks are reported as missing rather than
+deleted.
+
+On Android, use the system picker to choose a folder on the device or on
+supported external storage. Very large folders can make scans slow.
 
 ## Privacy
 
@@ -128,7 +144,9 @@ Title, Artist and Album. See [PRIVACY.md](PRIVACY.md).
 
 ### Do I need internet to use SPlowy?
 
-No. It installs, scans and plays music offline.
+No. It installs, scans and plays music offline. On Android, SPlowy asks for the
+internet permission for the optional online identification feature, and it does
+not use the network otherwise.
 
 ### Does SPlowy show ads?
 
@@ -140,24 +158,37 @@ No.
 
 Because tag writing is not implemented. SPlowy reads tags and never writes them.
 
-### Why are gapless playback, crossfade and the equalizer available?
+### Do gapless playback, crossfade and the equalizer work on Android?
 
-Because the Windows audio path supports them, and they have been exercised on the
-development machine. They are not claimed on other platforms — there are no other
-platforms.
+Yes. Android has the 20-band equalizer (with 25 presets and a preamp), crossfade
+(off, or 1–12 seconds) and gapless playback. Windows has the same three
+features.
 
-### Can SPlowy keep playing when the window is closed?
+### Can SPlowy keep playing in the background?
 
-No. Background playback and Windows media keys are not supported in this version.
-Closing the window ends playback.
+* **Android:** yes. Playback continues when you leave the app or lock the
+  screen. A media notification and lock-screen controls show the current track
+  with previous, play/pause and next. Headphone and Bluetooth media buttons
+  work, and audio pauses for calls and other apps that take over sound.
+* **Windows:** no. Background playback and Windows media keys are not supported.
+  Closing the window ends playback.
 
 ### Can I choose the output device?
 
-No. SPlowy uses the Windows default audio output.
+* **Windows:** no. SPlowy uses the Windows default audio output.
+* **Android:** SPlowy uses the device's current audio output. Change the output
+  with Android's own sound settings or your headphones/Bluetooth connection.
+
+### Are there Android screenshots in this repository?
+
+This repository includes real screenshots of the running Windows app. Any
+Android screenshot here is captured from the real Android app; no mock-ups are
+used.
 
 ### Are there links to other platforms or store badges?
 
-No. SPlowy is Windows only, and this repository shows only that.
+No. SPlowy is available for Windows and Android only, and this repository shows
+only those.
 
 ## Problems
 

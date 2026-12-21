@@ -1,10 +1,8 @@
 # SPlowy user manual
 
-**SPlowy is currently available exclusively for Windows PC.**
-
-This manual describes the Windows application, version 0.1.0 (build 6). No
-public installer has been published yet — the first public download is being
-prepared on the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases).
+SPlowy is available for **Windows PC** (0.1.0, build 6) and **Android** (0.2.0,
+build 7). This manual describes the Windows application in detail, then gives an
+[Android guide](#25-android-guide) with the differences and Android-only steps.
 
 New here? Start with [FIRST_STEPS.md](FIRST_STEPS.md) for a five-minute tour,
 then come back for the detail. If you want to know what a feature is *for* rather
@@ -38,6 +36,7 @@ than where it lives, read [FEATURES.md](FEATURES.md).
 22. [Limits of this version](#22-limits-of-this-version)
 23. [Updating and removing SPlowy](#23-updating-and-removing-splowy)
 24. [Getting help](#24-getting-help)
+25. [Android guide](#25-android-guide)
 
 ---
 
@@ -60,7 +59,9 @@ Three promises shape everything else:
 SPlowy is free to use, and it is intended to stay free. It has no account, no
 subscription and no adverts. Contributions are voluntary and unlock nothing.
 
-SPlowy runs on Windows only. There is no mobile, web or macOS version.
+SPlowy runs on Windows PC and Android. There is no iPhone, iPad, macOS, Linux
+or web version. Where this manual says "Windows", the behaviour described is
+Windows-specific; see the [Android guide](#25-android-guide) for Android.
 
 ## 2. Your first five minutes
 
@@ -506,7 +507,7 @@ source and scan it to fill the songs row.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Palette** | Green | Nine accents, each built for light and dark: green, blue, purple, pink, red, orange, yellow, teal, cyan |
-| **Follow system theme** | Off | Uses the Windows light or dark preference. Off means SPlowy stays dark. |
+| **Follow system theme** | Off | Uses the system light or dark preference. Off means SPlowy stays dark. |
 
 ### Audio
 
@@ -533,7 +534,7 @@ supports, and why anything unavailable is unavailable.
 
 | Setting | What it does |
 | --- | --- |
-| **Keyboard shortcuts** | Opens the full list; every key can be changed |
+| **Keyboard shortcuts** | Opens the full list; every key can be changed. Designed for a physical keyboard (Windows); on Android the app is driven by touch and the system media buttons. |
 
 ### About
 
@@ -541,8 +542,10 @@ Shows the application version, a short statement that SPlowy is local-library
 first, and a short statement that nothing leaves the device unless online
 identification is turned on.
 
-All settings are stored in the library database, not in the Windows registry.
-They survive an update, a reinstall and an uninstall, along with the library.
+All settings are stored in the library database, not in the Windows registry. On
+Windows they survive an update and a reinstall, along with the library. On
+Android they stay across updates installed over the existing app and are removed
+when you uninstall the app.
 
 ## 18. Keyboard shortcuts
 
@@ -639,8 +642,13 @@ More help is in [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
 ## 22. Limits of this version
 
-* **Windows PC only.** No Android, iOS, macOS, Linux or web version exists.
-* **No background playback or media keys.** Closing the window stops playback.
+These limits apply to the **Windows** version (0.1.0, build 6). The
+[Android guide](#25-android-guide) lists Android differences.
+
+* **No iPhone, iPad, macOS, Linux or web version.** Available for Windows PC
+  and Android only.
+* **No background playback or media keys.** On Windows, closing the window stops
+  playback. (Android has both.)
 * **No output-device picker.** The Windows default output device is used.
 * **No writing tags.** Tags are read only.
 * **No acoustic fingerprinting.** Matching uses text.
@@ -649,7 +657,7 @@ More help is in [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 * **No duplicate finder, conversion or CD ripping.**
 * **No automatic updates.**
 * **No cloud sync, account, sharing or store.**
-* **No public installer yet.** The first public download is being prepared.
+* **No keyboard shortcuts on Android.**
 
 ## 23. Updating and removing SPlowy
 
@@ -672,7 +680,8 @@ do not promise when the next version arrives.
 * Check [FAQ.md](FAQ.md).
 * Open an issue in [Issues](../../issues) with:
   * the SPlowy version from **Settings → About**;
-  * your Windows version;
+  * your platform: your Windows version, or your Android version and device
+    model;
   * what you did, what you expected and what happened;
   * a screenshot, if the problem is visual.
 
@@ -681,3 +690,93 @@ file type and where it is stored is enough.
 
 Support is best effort by one developer. There is no paid support, no response
 guarantee and no service-level agreement. See [SUPPORT.md](SUPPORT.md).
+
+## 25. Android guide
+
+This section covers what is different on Android. Everything the earlier
+sections say about the library, playlists, albums, search, sorting, queue,
+crossfade, gapless playback and the 20-band equalizer applies to Android too;
+Android is driven by touch and the system media buttons, and has no typed path
+source.
+
+### Installing and first launch on Android
+
+SPlowy for Android comes as an APK from the
+[Android release](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android).
+Full steps, including the Android security warning, are in
+[INSTALLATION.md](INSTALLATION.md#android-installation).
+
+On first launch the app has no library. Open **Library → Sources** and add your
+music.
+
+### Android: adding your music
+
+1. Open **Library → Sources** and tap **Add source**.
+2. Choose **Choose a music folder** to add a folder and its subfolders, or
+   **Choose music files** to add individual songs.
+3. In the Android picker, pick the folder or files and tap **Use this folder** /
+   **Allow** when Android asks.
+4. Wait for the scan. The source row shows a track count and the scan time.
+
+Android keeps this permission across restarts and reboots. SPlowy does not ask
+for broad storage permission and does not scan your whole storage. If the folder
+is moved, deleted or its permission is removed, the affected tracks are marked
+missing and stay in your playlists until the folder is added again.
+
+### Android playback and background audio
+
+* Tap a song to play it. The list you tapped from becomes the queue.
+* The playback bar at the bottom offers play/pause, previous, next, seek and
+  queue controls. Tap the bar to open the full player.
+* **Settings → Audio** holds gapless playback, crossfade (off, or 1–12 seconds),
+  the 20-band equalizer and volume.
+* **Background playback:** press Home or lock the screen and playback continues.
+  A media notification shows the cover, title and artist with previous,
+  play/pause and next buttons. The lock screen and the Android media panel show
+  the same controls.
+* **Headphones and Bluetooth:** unplugging headphones pauses playback. Headphone
+  and Bluetooth media buttons work while the app is running and the media
+  session is active.
+* **Audio focus:** playback pauses for calls and other apps that take over sound,
+  and resumes when the interruption ends unless the other app keeps the focus. A
+  short notification sound ducks the volume briefly instead of pausing.
+* **Notification permission (Android 13 and later):** SPlowy asks once, the first
+  time playback starts. If you deny it, playback still works without a media
+  notification. You can allow it later in **Settings → Apps → SPlowy →
+  Notifications**.
+
+### Android: where your data lives
+
+| Data | Location |
+| --- | --- |
+| Library database: tracks, playlists, albums, settings, history | App private storage |
+| Artwork cache | App private storage |
+
+Your music files are never copied into the app. Android removes the library
+database, playlists, settings and artwork cache when you uninstall SPlowy. Your
+music files stay where they are.
+
+### Android: updating and removing SPlowy
+
+**Updating.** Install the newer APK over the old one. If Android reports a
+signature conflict, uninstall the old version first (this clears the app's
+library database and settings, not your music), then install the new APK and add
+your music again.
+
+**Removing.** Long-press **SPlowy** in the app list, or open **Settings → Apps →
+SPlowy**, and choose **Uninstall**. Your music files are not removed.
+
+### Android: limits and unverified hardware behaviour
+
+* No typed path source; keyboard shortcuts are designed for a physical
+  keyboard on Windows (Android is driven by touch and system media buttons).
+* No MediaStore scanning; music is added through the Android file picker.
+* No tag writing and no acoustic fingerprinting, same as Windows.
+* The APK is self-signed, not distributed through Google Play, and has no
+automatic update.
+* Before the 0.2.0 release, Android features were exercised on an Android 12
+  emulator (API 32). Physical Bluetooth headsets, hardware media buttons, real
+  lock-screen rendering, screen-off playback and the Android 13+ notification
+  permission prompt were not tested on a physical phone before release. If one
+  of these behaves differently on your device, please report it in
+  [Issues](../../issues).

@@ -1,19 +1,17 @@
 # SPlowy — support
 
-**SPlowy is currently available exclusively for Windows PC.**
+SPlowy is available for **Windows PC** and **Android**. This page explains where
+to get help and what to include in a report.
 
 ## Where to get help
 
-* **Documentation first:**
-  * [FIRST_STEPS.md](FIRST_STEPS.md) — a five-minute start
-  * [INSTALLATION.md](INSTALLATION.md) — install, update, uninstall
-  * [USER_MANUAL.md](USER_MANUAL.md) — every screen and setting
-  * [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — common problems
-  * [FAQ.md](FAQ.md) — short answers
-  * [SYSTEM_REQUIREMENTS.md](SYSTEM_REQUIREMENTS.md) — Windows version and hardware
-  * [KEYBOARD_SHORTCUTS.md](KEYBOARD_SHORTCUTS.md) — every shortcut
-  * [RELEASES.md](RELEASES.md) — version and release status
-  * [PRIVACY.md](PRIVACY.md) — what stays on your PC
+* Read [TROUBLESHOOTING.md](TROUBLESHOOTING.md) first — it covers the most
+  common problems on Windows and Android.
+* Read [FAQ.md](FAQ.md) for short answers.
+* Read [INSTALLATION.md](INSTALLATION.md) for install and update steps.
+* Read [USER_MANUAL.md](USER_MANUAL.md) for every screen and setting, including
+  the Android-specific behaviour.
+* Read [RELEASES.md](RELEASES.md) for version numbers and download checksums.
 
 * **Ask a question or report a problem:** open an issue in
   [Issues](../../issues). This is the only support channel.
@@ -23,12 +21,17 @@ support phone number is published, because there is no support desk.
 
 ## What to include in a report
 
-1. The SPlowy version from **Settings → About**.
-2. Your Windows version (press **Win + R**, type `winver`).
+1. The SPlowy version from **Settings → About** (for example `0.2.0 (build 7)`).
+2. Your platform:
+   * **Windows:** your Windows version (press **Win + R**, type `winver`).
+   * **Android:** your Android version and device model (for example **Settings
+     → About phone**), and which APK you installed (`arm64-v8a`, `armeabi-v7a`
+     or `universal`).
 3. What you did, step by step.
 4. What you expected.
 5. What happened, including the exact error text.
-6. Where the file lives: local disk, USB drive or network share.
+6. Where the music lives: local disk, external drive, network share, or the
+   folder you picked in the Android file picker.
 
 A screenshot helps for anything visual. Do not attach music files, personal
 documents or your library database.
@@ -41,9 +44,6 @@ documents or your library database.
   reported feature will be added.
 * A clear, reproducible report is far more likely to get attention than a vague
   one.
-
-SPlowy has no public release yet. Support for an unreleased build is limited to
-what is documented here.
 
 ## Reporting a security problem
 
@@ -77,7 +77,7 @@ document. Until then, any page asking for money for SPlowy is not official.
 To avoid disappointment, these are explicit:
 
 * No promised release dates or update cadence.
-* No promised platforms beyond Windows PC.
+* No promised platforms beyond Windows PC and Android.
 * No promised features, and no roadmap with dates.
 * No guaranteed fixes.
 * No guaranteed response time.
@@ -86,9 +86,10 @@ To avoid disappointment, these are explicit:
 
 | Platform | Supported |
 | --- | --- |
-| Windows 10 (2004+) and Windows 11, x64 | Yes, the only supported platform |
+| Windows 10 (2004+) and Windows 11, x64 | Yes — public release v0.1.0 |
+| Android 7.0 (API 24) or later | Yes — public release v0.2.0-android |
 | Windows 8.1 and older, 32-bit Windows, Windows on ARM | No |
-| Android, iOS, macOS, Linux, web | No. Not available and not announced. |
+| iPhone, iPad, iOS, macOS, Linux, web | No. Not available and not announced. |
 
 ## Related documents
 
