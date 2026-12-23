@@ -93,8 +93,10 @@ account or installation ID.
 
 ### Windows
 
-The Windows installer needs no administrator rights and installs no background
-service. SPlowy opens the network only when online identification is on.
+The Windows app package needs the SPlowy Development certificate trusted once by
+an administrator, and installs no background service. SPlowy opens the network
+only when online identification is on. On Windows, changing song metadata
+writes only to the audio file you choose in **Edit metadata**.
 
 ### Android
 

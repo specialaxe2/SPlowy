@@ -61,8 +61,9 @@ Select a song to start playing. The list you picked it from becomes the queue.
 
 * **Closing the window stops playback.** Background playback is not supported in
   the Windows version.
-* **Your tags are read, never written.** The "Write tags to files" setting is
-  shown as unavailable on purpose.
+* **Your tags change only when you ask.** A playlist row's three-dot menu has
+  **Edit metadata**. Saving there writes the new title, artist, genre and cover
+  into that audio file. The "Write tags to files" setting stays unavailable.
 * **Nothing leaves your PC** unless you turn on online identification in
   Settings → Library.
 * **SPlowy is free**, with no account and no subscription.

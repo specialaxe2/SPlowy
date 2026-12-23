@@ -1,6 +1,6 @@
 # SPlowy features, explained
 
-SPlowy is available for **Windows PC** (0.1.0, build 6) and **Android** (0.2.0,
+SPlowy is available for **Windows PC** (0.2.0, build 7) and **Android** (0.2.0,
 build 7). Most features work the same on both. This guide names the platform
 whenever something differs, and section **G** lists what each platform does
 not do.
@@ -518,8 +518,38 @@ drag rows into place.
 * From inside a playlist, select **Add songs** and pick tracks from the library.
 * From a source menu, a single-file source can be added directly.
 
-**Remove songs.** Use the remove control on a row inside the playlist. The song
-is removed from that playlist only and stays in your library.
+**Remove songs.** Open the three-dot menu on a row inside the playlist and choose
+**Remove from playlist**. The song is removed from that playlist only and stays
+in your library. The audio file is never deleted.
+
+**Edit song metadata (Windows only).**
+
+**What it is.** A small editor for one song's title, artist, genre and cover
+art, opened from a playlist row.
+
+**What it does in SPlowy.** The row menu on Windows has **Edit metadata** and
+**Remove from playlist**. **Edit metadata** opens an editor with the song's
+current title, artist, genre and embedded cover. When you choose **Save
+changes**, SPlowy writes the new values into the audio file itself and updates
+the library. The audio is not re-encoded, and other tags (such as album or
+comment) are kept. Title is required; artist and genre can be cleared to remove
+them from the file. The cover must be a JPG or PNG image up to 8 MB.
+
+**Why you would use it.** To fix a misspelled title, add a missing genre or
+replace a wrong cover without another tag editor.
+
+**How to use it.**
+
+1. Open a playlist and open the three-dot menu on a song row.
+2. Choose **Edit metadata**.
+3. Change the title, artist, genre, or choose a new cover image.
+4. Choose **Save changes**. SPlowy shows a saving state, writes the file safely
+   and closes the editor. If you try to close with unsaved changes, SPlowy asks
+   before discarding them.
+
+**Supported formats:** MP3 (ID3v2.3 and ID3v2.4), FLAC, M4A/M4B and WAV. OGG,
+OGA, Opus, AAC and MP3 files with old ID3v2.2 tags show a clear message and
+cannot be edited. Android does not have this editor.
 
 **Reorder tracks.** Drag a row up or down inside the playlist. The new order is
 saved as the playlist's stored order.
@@ -639,7 +669,7 @@ and gives the reason for anything it cannot do. Then:
 | **Scan sources on launch** | Runs an incremental scan of enabled sources when SPlowy starts |
 | **Identify tracks online** | Opts in to MusicBrainz matching and Cover Art Archive covers |
 | **Identify unmatched tracks** | Runs one identification pass; needs the switch above |
-| **Write tags to files** | Shown as unavailable: SPlowy reads tags and never writes them |
+| **Write tags to files** | Shown as unavailable. Manual editing on Windows uses **Edit metadata** in a playlist row |
 
 ### Keyboard
 
@@ -649,7 +679,7 @@ and gives the reason for anything it cannot do. Then:
 
 ### About
 
-Shows the version (`0.1.0 (build 6)` on Windows, `0.2.0 (build 7)` on Android), a short statement that SPlowy is a local
+Shows the version (`0.2.0 (build 7)` on Windows and Android), a short statement that SPlowy is a local
 library first, and a short statement that nothing leaves the device unless you
 turn on online identification.
 
@@ -704,7 +734,9 @@ These are real limits of the current releases, not a list of promises.
 
 * **No iPhone, iPad, macOS, Linux or web version.** Available for Windows PC
   and Android only.
-* **No writing tags to files.** Tags are read; SPlowy never writes them.
+* **No automatic tag writing.** SPlowy does not rewrite tags on its own. On
+  Windows, a song's tags change only when you use **Edit metadata** in a
+  playlist and save. Android does not edit tags.
 * **No acoustic fingerprinting.** Online identification matches by text.
 * **No named user equalizer presets.** You can build a curve, but not save it
   under your own preset name.

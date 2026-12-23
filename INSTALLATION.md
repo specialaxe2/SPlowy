@@ -23,39 +23,56 @@ connection. SPlowy is free to use and will stay free.
 ### 1. Download
 
 1. Open the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases).
-2. Open the **Windows** release, **v0.1.0**.
-3. Download `SPlowy_Setup_0.1.0_x64.exe` (about 16 MB).
+2. Open the **Windows** release, **v0.2.0-windows**.
+3. Download `SPlowy_0.2.0.7_x64.msix` (19.2 MB).
 
-The release notes list the exact size and SHA-256 checksum of the installer.
+The release notes list the exact size and SHA-256 checksum of the package.
 
-### 2. Install
+The previous Windows installer `SPlowy_Setup_0.1.0_x64.exe` stays available on
+the [v0.1.0](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.1.0)
+release page. It is version 0.1.0 and has no metadata editor.
 
-1. Run `SPlowy_Setup_0.1.0_x64.exe`. The default install is for your own user
-   account and needs no administrator password.
-2. Choose **Install**. The wizard copies about 43 MB.
-3. Start **SPlowy** from the Start menu.
+### 2. Trust the signing certificate
 
-The installer is **not code-signed**, so Windows SmartScreen can show "Windows
-protected your PC" with **Unknown publisher**. If you have checked that the file
-came from the official release and its SHA-256 matches the release notes, choose
-**More info**, then **Run anyway**. Do not disable security software to force an
-install.
+The package is signed with the self-signed **SPlowy Development** certificate
+(`CN=SPlowy Development`). Windows installs an MSIX package only when that
+certificate is trusted in the machine's certificate store. Do this once on the
+PC, as an administrator:
+
+1. Put the public certificate file `SPlowy-Development.cer` on the PC.
+2. In an administrator PowerShell window, run:
+   ```
+   Import-Certificate -FilePath SPlowy-Development.cer -CertStoreLocation Cert:\LocalMachine\TrustedPeople
+   ```
+
+### 3. Install
+
+1. Double-click `SPlowy_0.2.0.7_x64.msix` and choose **Install**.
+   Or, in PowerShell, run:
+   ```
+   Add-AppxPackage -Path SPlowy_0.2.0.7_x64.msix
+   ```
+2. Start **SPlowy** from the Start menu.
+
+The package identity is `SPlowy.Desktop` and the package version is `0.2.0.7`.
 
 To check the checksum, open a Command Prompt and run:
 
 ```
-certutil -hashfile SPlowy_Setup_0.1.0_x64.exe SHA256
+certutil -hashfile SPlowy_0.2.0.7_x64.msix SHA256
 ```
 
-### What the installer does
+### What the package does
 
-* It installs SPlowy into `%LOCALAPPDATA%\Programs\SPlowy` by default.
+* It installs SPlowy as a Windows app package with the identity
+  `SPlowy.Desktop` and version `0.2.0.7`.
 * It adds **SPlowy** to the Start menu and to **Settings → Apps → Installed apps**.
-* It offers a desktop shortcut as an option (off by default).
-* It registers its own uninstaller.
 * It does not open a browser, install a service, add a startup entry, or change
   file associations.
-* It does not copy your music and never writes to your library files.
+* It does not copy your music. SPlowy writes to an audio file only when you use
+  **Edit metadata** in a playlist and save.
+* The Windows metadata editor works on MP3, FLAC, M4A/M4B and WAV files. OGG,
+  Opus and AAC files show a clear message instead of saving.
 
 ### 3. First start
 
@@ -90,7 +107,8 @@ There is no automatic update service.
 
 1. Check the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases)
    when you want a newer version.
-2. Run the newer installer. It replaces the old version in place.
+2. Install the newer `.msix`. It has the same identity (`SPlowy.Desktop`) and a
+   higher version, so Windows replaces the old version in place.
 3. Your library is not reset: the database and the artwork cache live outside
    the application package and are reused.
 
@@ -104,7 +122,7 @@ does not download anything in the background.
 
 What is removed:
 
-* The application and its Start-menu entry.
+* The application package, its files and its Start-menu entry.
 
 What stays:
 
@@ -122,8 +140,9 @@ See [TROUBLESHOOTING.md](TROUBLESHOOTING.md). Common causes:
 
 * The Windows version is older than 2004.
 * The download did not finish.
-* A security policy blocks installers on a managed PC.
-* SmartScreen showed an unknown publisher warning and you chose not to continue.
+* The SPlowy Development certificate is not trusted in
+  `LocalMachine\TrustedPeople` on this PC.
+* A security policy blocks app packages on a managed PC.
 
 Do not disable security software or change system policies to force an install.
 Ask your administrator, or wait for a build that installs normally.
@@ -285,11 +304,14 @@ the folder permission from any other app.
 
 ## Development builds are not for public use
 
-Development builds used while the app is being prepared — Windows `.msix`
-packages signed with a project development certificate, unpackaged Windows
+Development builds used while the app is being prepared — unpackaged Windows
 builds started straight from the build folder, Android debug APKs or test
 builds — are not published here, are not supported, and must not be
 redistributed. They exist only to test the app on the development machine.
+
+The Windows `.msix` package on the **v0.2.0-windows** release is the published
+Windows download. It is signed with the project's SPlowy Development
+certificate; the steps above explain how to trust it.
 
 The public downloads are the files attached to the releases on
 <https://github.com/specialaxe2/SPlowy-Downloads/releases>.

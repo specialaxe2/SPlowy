@@ -1,6 +1,6 @@
 # SPlowy user manual
 
-SPlowy is available for **Windows PC** (0.1.0, build 6) and **Android** (0.2.0,
+SPlowy is available for **Windows PC** (0.2.0, build 7) and **Android** (0.2.0,
 build 7). This manual describes the Windows application in detail, then gives an
 [Android guide](#25-android-guide) with the differences and Android-only steps.
 
@@ -48,9 +48,10 @@ inside them, builds a library, and plays the files where they are.
 
 Three promises shape everything else:
 
-1. **Your files are yours.** SPlowy does not copy, move, rename, rewrite or
-   delete your music. The only files it writes are its own library database and
-   its own artwork cache.
+1. **Your files are yours.** SPlowy does not copy, move, rename or delete your
+   music. It writes its own library database and artwork cache. On Windows, the
+   one change it makes to a music file is when you choose **Edit metadata** in a
+   playlist and save.
 2. **It works offline.** No account, no login, no cloud, no telemetry. The
    optional online identification is off until you turn it on.
 3. **It tells the truth.** A feature the Windows build cannot do is shown as
@@ -332,8 +333,29 @@ The playlist's menu offers **Rename**, **Change artwork**, **Edit description**,
 
 * From the Songs list, use the per-track menu and choose **Add to playlist**.
 * From inside a playlist, use **Add songs** to pick tracks from the library.
-* Remove a song with its per-track menu inside the playlist. This removes it from
-  the playlist only.
+* On Windows, each playlist row has a three-dot menu with **Edit metadata** and
+  **Remove from playlist**.
+* **Remove from playlist** removes the song from the playlist only. The audio
+  file is not deleted.
+
+### Edit song metadata (Windows)
+
+1. Open a playlist and open the three-dot menu on a song row.
+2. Choose **Edit metadata**.
+3. Change **Title**, **Artist** or **Genre**, or choose **Choose image…** to
+   replace the cover art with a JPG or PNG file (up to 8 MB).
+4. Choose **Save changes**. SPlowy writes the values into the audio file itself,
+   not only into its library database, and shows a saving state while it does.
+
+Title is required. Leaving Artist or Genre empty removes it from the file.
+Other tags, such as album or comment, are kept. The audio is not re-encoded, so
+it sounds exactly as before. Changes appear at once in the library, search,
+genres, artists, albums, artwork and the queue.
+
+Supported files: MP3 (ID3v2.3 and ID3v2.4), FLAC, M4A/M4B and WAV. OGG, OGA,
+Opus, AAC and MP3 files with old ID3v2.2 tags show a clear message and cannot be
+edited. If you close the editor with unsaved changes, SPlowy asks before
+discarding them. Android does not have this editor.
 
 ### Reorder tracks
 
@@ -528,7 +550,7 @@ supports, and why anything unavailable is unavailable.
 | **Scan sources on launch** | On | Scans enabled sources when the app starts |
 | **Identify tracks online** | Off | Allows MusicBrainz matching and Cover Art Archive covers |
 | **Identify unmatched tracks** | — | Runs one identification pass over eligible tracks; needs the setting above |
-| **Write tags to files** | Off | Shown as **unavailable**. SPlowy reads tags and does not write them. |
+| **Write tags to files** | Off | Shown as **unavailable**. On Windows, manual editing uses **Edit metadata** in a playlist row. |
 
 ### Keyboard
 
@@ -642,7 +664,7 @@ More help is in [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
 ## 22. Limits of this version
 
-These limits apply to the **Windows** version (0.1.0, build 6). The
+These limits apply to the **Windows** version (0.2.0, build 7). The
 [Android guide](#25-android-guide) lists Android differences.
 
 * **No iPhone, iPad, macOS, Linux or web version.** Available for Windows PC
@@ -650,7 +672,9 @@ These limits apply to the **Windows** version (0.1.0, build 6). The
 * **No background playback or media keys.** On Windows, closing the window stops
   playback. (Android has both.)
 * **No output-device picker.** The Windows default output device is used.
-* **No writing tags.** Tags are read only.
+* **Tag editing has limits.** Manual metadata editing works for MP3, FLAC,
+  M4A/M4B and WAV only. OGG, OGA, Opus, AAC and old ID3v2.2 MP3 files are
+  rejected with a message. Android cannot edit tags.
 * **No acoustic fingerprinting.** Matching uses text.
 * **No named user equalizer presets.** A curve is stored as the current curve.
 * **No "Liked songs" screen.** Liked tracks are stored but not shown.

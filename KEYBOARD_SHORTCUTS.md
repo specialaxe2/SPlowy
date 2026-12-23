@@ -1,10 +1,10 @@
 # SPlowy keyboard shortcuts (Windows)
 
-Keyboard shortcuts apply to the **Windows PC** version (0.1.0, build 6).
+Keyboard shortcuts apply to the **Windows PC** version (0.2.0, build 7).
 Android uses touch controls and the system media buttons; it has no keyboard
 shortcut screen.
 
-Every shortcut below is the default in version 0.1.0 (build 6). All of them can
+Every shortcut below is the default in version 0.2.0 (build 7). All of them can
 be changed in **Settings → Keyboard shortcuts** (or **Ctrl + /**).
 
 Shortcuts work only while SPlowy has focus. None of them is registered

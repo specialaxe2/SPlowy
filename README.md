@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/specialaxe2/SPlowy-Downloads/releases"><img alt="Download SPlowy" src="https://img.shields.io/badge/download-Windows%20%2B%20Android-2ea44f?style=for-the-badge"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20PC%20%7C%20Android-555?style=for-the-badge">
-  <img alt="Windows version" src="https://img.shields.io/badge/Windows-0.1.0%20(build%206)-555?style=for-the-badge">
+  <img alt="Windows version" src="https://img.shields.io/badge/Windows-0.2.0%20(build%207)-555?style=for-the-badge">
   <img alt="Android version" src="https://img.shields.io/badge/Android-0.2.0%20(build%207)-555?style=for-the-badge">
 </p>
 
@@ -40,14 +40,21 @@ All downloads are on the official releases page:
 
 | Platform | Download | Size | Release |
 | --- | --- | --- | --- |
-| **Windows PC (x64)** | `SPlowy_Setup_0.1.0_x64.exe` | about 16 MB | [Windows release v0.1.0](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.1.0) |
+| **Windows PC (x64)** | `SPlowy_0.2.0.7_x64.msix` | 19.2 MB | [Windows release v0.2.0-windows](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-windows) |
 | **Android — most phones** | `SPlowy_0.2.0_android-arm64-v8a.apk` | 31.6 MB | [Android release v0.2.0-android](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android) |
 | **Android — older 32-bit devices** | `SPlowy_0.2.0_android-armeabi-v7a.apk` | 29.4 MB | [Android release v0.2.0-android](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android) |
 | **Android — any device** | `SPlowy_0.2.0_android-universal.apk` | 91.1 MB | [Android release v0.2.0-android](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android) |
 
+The previous Windows installer, `SPlowy_Setup_0.1.0_x64.exe`, stays available on
+its own release page ([v0.1.0](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.1.0)).
+It is version 0.1.0 and does not include the metadata editor.
+
 ### Which download should I choose?
 
-* **On a Windows PC:** download `SPlowy_Setup_0.1.0_x64.exe`.
+* **On a Windows PC:** download `SPlowy_0.2.0.7_x64.msix`. It is a signed Windows
+  app package. Before the first install, Windows must trust the SPlowy
+  Development certificate included in the package signature. The steps are in
+  [INSTALLATION.md](INSTALLATION.md#windows-installation).
 * **On an Android phone or tablet:** download
   `SPlowy_0.2.0_android-arm64-v8a.apk`. It is the smaller file and works on
   almost every phone made since 2017. If your device is an older 32-bit phone,
@@ -92,8 +99,10 @@ both platforms.
 
 ## Three things SPlowy promises
 
-1. **Your files stay yours.** SPlowy does not copy, move, rename, rewrite or
-   delete your music. It points at it.
+1. **Your files stay yours.** SPlowy does not copy, move, rename or delete
+   your music. It points at it. The one exception is the Windows metadata
+   editor: when you choose **Edit metadata** and save, SPlowy writes the title,
+   artist, genre and cover you entered into that audio file.
 2. **It works offline.** No login, no telemetry. The one online feature —
    track identification — is off until you turn it on.
 3. **It tells the truth.** Anything a platform cannot do is shown as
@@ -113,6 +122,10 @@ both platforms.
 * **It keeps playing in the background on Android.** A media notification shows
   the current track and offers play, pause, next and previous. Audio pauses for
   calls and other apps that take over sound.
+* **It respects your tags.** On Windows, a playlist row's menu has **Edit
+  metadata**. You can change a song's title, artist, genre and cover art. The
+  change is written into the audio file itself. MP3, FLAC, M4A/M4B and WAV are
+  supported; OGG, Opus and AAC files show a clear message instead.
 * **It groups music your way.** Playlists and your own albums are yours to
   name, describe and illustrate — not dictated by file tags.
 * **It stays quiet.** No ads, no upsell, no auto-update that changes things
@@ -123,6 +136,7 @@ both platforms.
 | Area | Windows PC | Android |
 | --- | --- | --- |
 | Local library, search, sort and genre filter | Yes | Yes |
+| Edit song metadata and cover art (written into the audio file) | Yes — MP3, FLAC, M4A/M4B, WAV | No |
 | Playlists and your own albums | Yes | Yes |
 | Play, pause, seek, next, previous, shuffle, repeat | Yes | Yes |
 | Queue management | Yes | Yes |
@@ -227,9 +241,13 @@ No. SPlowy is proprietary software. The application source is not published;
 this repository holds the download, documentation and support material.
 
 **Does SPlowy copy or change my music?**
-No. It references your files in place and never writes to them. Tags are read
-only. On Android, SPlowy reads the folder or files you picked with the Android
-file picker and keeps that permission; it never moves or edits your files.
+No, except when you ask it to write tags. It references your files in place and
+never copies or moves them. On Windows, a playlist row's three-dot menu has
+**Edit metadata**. When you save changes there, SPlowy writes the new title,
+artist, genre and cover into that audio file. The file is replaced safely, the
+audio is not re-encoded, and all other tags are kept. On Android, SPlowy reads
+the folder or files you picked with the Android file picker and keeps that
+permission; it never moves or edits your files.
 
 **Which files can it play?**
 `mp3`, `flac`, `m4a`, `m4b`, `aac`, `ogg`, `oga`, `opus` and `wav`.
@@ -288,7 +306,8 @@ lookups you turn on yourself. See [PRIVACY.md](PRIVACY.md).
 
 SPlowy is a private, actively developed project.
 
-* **Windows:** version 0.1.0 (build 6) is the current public release.
+* **Windows:** version 0.2.0 (build 7) is the current public release. The
+  older 0.1.0 installer remains available on its release page.
 * **Android:** version 0.2.0 (build 7) is the first public Android release.
 * There is **no update schedule.** The project does not promise regular
   releases, and this page will not pretend otherwise.

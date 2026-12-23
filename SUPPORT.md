@@ -86,7 +86,7 @@ To avoid disappointment, these are explicit:
 
 | Platform | Supported |
 | --- | --- |
-| Windows 10 (2004+) and Windows 11, x64 | Yes — public release v0.1.0 |
+| Windows 10 (2004+) and Windows 11, x64 | Yes — public release v0.2.0-windows |
 | Android 7.0 (API 24) or later | Yes — public release v0.2.0-android |
 | Windows 8.1 and older, 32-bit Windows, Windows on ARM | No |
 | iPhone, iPad, iOS, macOS, Linux, web | No. Not available and not announced. |

@@ -10,8 +10,9 @@ From the official releases page only:
 
 **<https://github.com/specialaxe2/SPlowy-Downloads/releases>**
 
-* **Windows PC:** `SPlowy_Setup_0.1.0_x64.exe` (about 16 MB, x64), release
-  **v0.1.0**. It needs no administrator rights.
+* **Windows PC:** `SPlowy_0.2.0.7_x64.msix` (19.2 MB, x64), release
+  **v0.2.0-windows**. The older `SPlowy_Setup_0.1.0_x64.exe` installer stays
+  available on release **v0.1.0**.
 * **Android:** an APK from release **v0.2.0-android**, version 0.2.0 (build 7).
   Use `SPlowy_0.2.0_android-arm64-v8a.apk` on almost every phone, or
   `SPlowy_0.2.0_android-universal.apk` if you are not sure which file your
@@ -21,10 +22,14 @@ The release notes list the size and SHA-256 checksum of every file.
 
 ### Will Windows warn me when I install it?
 
-The installer has no code signature yet, so SmartScreen can show "Windows
-protected your PC" with **Unknown publisher**. Check that the file came from the
-official release and that its SHA-256 matches the release notes, then choose
-**More info** and **Run anyway**. Do not disable security software.
+The Windows package is signed with the self-signed **SPlowy Development**
+certificate (`CN=SPlowy Development`). Windows installs the package only when
+that certificate is trusted in `LocalMachine\TrustedPeople`. An administrator
+must add the public `SPlowy-Development.cer` there once. See
+[INSTALLATION.md](INSTALLATION.md#windows-installation).
+
+The older 0.1.0 installer is not signed, so SmartScreen can show "Windows
+protected your PC" for that file.
 
 ### Will Android warn me when I install the APK?
 
@@ -91,8 +96,10 @@ next version. See [RELEASES.md](RELEASES.md).
 
 ### Does SPlowy copy or move my music?
 
-No. SPlowy references files where they are. It does not copy, move, rename,
-rewrite or delete them.
+No. SPlowy references files where they are. It does not copy, move, rename or
+delete them. The one exception is the Windows metadata editor: when you choose
+**Edit metadata** and save, SPlowy writes the new title, artist, genre and
+cover into that audio file.
 
 On Android, SPlowy reads the folder or files you pick with the Android file
 picker. It keeps that permission across restarts so it can find your music
@@ -100,8 +107,11 @@ again. It does not scan your whole storage.
 
 ### Does SPlowy change my tags?
 
-No. Tags are read only. The "Write tags to files" setting is shown as
-unavailable.
+Only when you ask. On Windows, a playlist row's three-dot menu has **Edit
+metadata**. Saving there writes the title, artist, genre and cover you entered
+into the audio file. The audio is not re-encoded and other tags are kept. The
+"Write tags to files" setting is still shown as unavailable; manual editing
+uses the **Edit metadata** menu instead. Android does not write tags.
 
 ### What file types does SPlowy play?
 
@@ -156,7 +166,9 @@ No.
 
 ### Why is "Write tags to files" greyed out?
 
-Because tag writing is not implemented. SPlowy reads tags and never writes them.
+That automatic setting is not implemented. On Windows, manual editing is done
+explicitly from a playlist row: open the three-dot menu and choose **Edit
+metadata**. Android does not edit tags.
 
 ### Do gapless playback, crossfade and the equalizer work on Android?
 
