@@ -8,15 +8,15 @@ SPlowy is available for **Windows PC** and **Android**.
 
 From the official releases page only:
 
-**<https://github.com/specialaxe2/SPlowy-Downloads/releases>**
+**<https://github.com/specialaxe2/SPlowy/releases>**
 
-* **Windows PC:** `SPlowy_0.2.0.7_x64.msix` (19.2 MB, x64), release
-  **v0.2.0-windows**. The older `SPlowy_Setup_0.1.0_x64.exe` installer stays
-  available on release **v0.1.0**.
-* **Android:** an APK from release **v0.2.0-android**, version 0.2.0 (build 7).
-  Use `SPlowy_0.2.0_android-arm64-v8a.apk` on almost every phone, or
-  `SPlowy_0.2.0_android-universal.apk` if you are not sure which file your
-  device needs.
+* **Windows PC:** `SPlowy_0.3.0.8_x64.msix` (19.5 MB, x64), or the
+  `SPlowy_Setup_0.3.0_x64.exe` installer, from release **v0.3.0**. The older
+  `SPlowy_0.2.0.7_x64.msix` and `SPlowy_Setup_0.1.0_x64.exe` installers stay
+  available on their previous releases.
+* **Android:** an APK from release **v0.3.0**, version 0.3.0 (build 8).
+  Use `SPlowy_0.3.0_android-arm64-v8a.apk` on almost every phone, or
+  `SPlowy_0.3.0_android-universal.apk` if you are not sure which file your device needs.
 
 The release notes list the size and SHA-256 checksum of every file.
 
@@ -169,6 +169,17 @@ No.
 That automatic setting is not implemented. On Windows, manual editing is done
 explicitly from a playlist row: open the three-dot menu and choose **Edit
 metadata**. Android does not edit tags.
+
+### What is Manual Mix?
+
+Manual Mix is a playlist transition editor in the **Windows** version. Open a
+playlist, select **Mix**, and each boundary between two neighbouring songs gets
+its own saved transition. You can set the transition duration, choose an
+outgoing fade-out curve for Track A and an incoming fade-in curve for Track B
+(Linear, Equal Power or Pure Track), and drag each track's waveform position.
+Preview plays one boundary; **Save** makes normal playlist playback use every
+saved transition at the correct song boundaries. Manual Mix is separate from the
+global Crossfade setting. It is **not available on Android**.
 
 ### Do gapless playback, crossfade and the equalizer work on Android?
 

@@ -12,7 +12,7 @@ page are the same on both platforms; Android-only problems are in the
   device processor (`arm64-v8a` for almost all phones, or the universal APK if
   you are not sure).
 * The app was downloaded from
-  <https://github.com/specialaxe2/SPlowy-Downloads/releases> and nowhere else.
+  <https://github.com/specialaxe2/SPlowy/releases> and nowhere else.
 * The download finished. A partial file does not install.
 * The music is on a disk, share or Android folder that is connected and
   readable, and SPlowy has been allowed to read it.
@@ -115,6 +115,13 @@ overrides it, or no track is loaded, the change may not be audible.
 ### Playback stops when I close the window
 
 Expected. Background playback is not supported on Windows in this version.
+
+### Manual Mix transitions do not use the Crossfade setting
+
+This is expected. Manual Mix (Windows) saves its own duration and outgoing
+fade-out / incoming fade-in envelopes per playlist pair. The global **Crossfade**
+setting applies to ordinary playback only. Manual Mix is not available on
+Android.
 
 ### Gapless playback or crossfade does not do anything
 

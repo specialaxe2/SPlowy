@@ -21,7 +21,7 @@ support phone number is published, because there is no support desk.
 
 ## What to include in a report
 
-1. The SPlowy version from **Settings → About** (for example `0.2.0 (build 7)`).
+1. The SPlowy version from **Settings → About** (for example `0.3.0 (build 8)`).
 2. Your platform:
    * **Windows:** your Windows version (press **Win + R**, type `winver`).
    * **Android:** your Android version and device model (for example **Settings
@@ -86,8 +86,8 @@ To avoid disappointment, these are explicit:
 
 | Platform | Supported |
 | --- | --- |
-| Windows 10 (2004+) and Windows 11, x64 | Yes — public release v0.2.0-windows |
-| Android 7.0 (API 24) or later | Yes — public release v0.2.0-android |
+| Windows 10 (2004+) and Windows 11, x64 | Yes — public release v0.3.0 |
+| Android 7.0 (API 24) or later | Yes — public release v0.3.0 |
 | Windows 8.1 and older, 32-bit Windows, Windows on ARM | No |
 | iPhone, iPad, iOS, macOS, Linux, web | No. Not available and not announced. |
 

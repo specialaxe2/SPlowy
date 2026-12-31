@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/specialaxe2/SPlowy-Downloads/releases"><img alt="Download SPlowy" src="https://img.shields.io/badge/download-Windows%20%2B%20Android-2ea44f?style=for-the-badge"></a>
+  <a href="https://github.com/specialaxe2/SPlowy/releases"><img alt="Download SPlowy" src="https://img.shields.io/badge/download-Windows%20%2B%20Android-2ea44f?style=for-the-badge"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20PC%20%7C%20Android-555?style=for-the-badge">
-  <img alt="Windows version" src="https://img.shields.io/badge/Windows-0.2.0%20(build%207)-555?style=for-the-badge">
-  <img alt="Android version" src="https://img.shields.io/badge/Android-0.2.0%20(build%207)-555?style=for-the-badge">
+  <img alt="Windows version" src="https://img.shields.io/badge/Windows-0.3.0%20(build%208)-555?style=for-the-badge">
+  <img alt="Android version" src="https://img.shields.io/badge/Android-0.3.0%20(build%208)-555?style=for-the-badge">
 </p>
 
 ---
@@ -36,31 +36,38 @@ SPlowy is available for **Windows PC** and **Android**.
 
 All downloads are on the official releases page:
 
-**<https://github.com/specialaxe2/SPlowy-Downloads/releases>**
+**<https://github.com/specialaxe2/SPlowy/releases>**
+
+The current release is **v0.3.0** (version 0.3.0, build 8) for Windows PC and
+Android:
 
 | Platform | Download | Size | Release |
 | --- | --- | --- | --- |
-| **Windows PC (x64)** | `SPlowy_0.2.0.7_x64.msix` | 19.2 MB | [Windows release v0.2.0-windows](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-windows) |
-| **Android — most phones** | `SPlowy_0.2.0_android-arm64-v8a.apk` | 31.6 MB | [Android release v0.2.0-android](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android) |
-| **Android — older 32-bit devices** | `SPlowy_0.2.0_android-armeabi-v7a.apk` | 29.4 MB | [Android release v0.2.0-android](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android) |
-| **Android — any device** | `SPlowy_0.2.0_android-universal.apk` | 91.1 MB | [Android release v0.2.0-android](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android) |
+| **Windows PC (x64)** — recommended | [`SPlowy_0.3.0.8_x64.msix`](https://github.com/specialaxe2/SPlowy/releases/download/v0.3.0/SPlowy_0.3.0.8_x64.msix) | 19.5 MB | [v0.3.0](https://github.com/specialaxe2/SPlowy/releases/tag/v0.3.0) |
+| **Windows PC (x64)** — setup installer | [`SPlowy_Setup_0.3.0_x64.exe`](https://github.com/specialaxe2/SPlowy/releases/download/v0.3.0/SPlowy_Setup_0.3.0_x64.exe) | 15.2 MB | [v0.3.0](https://github.com/specialaxe2/SPlowy/releases/tag/v0.3.0) |
+| **Android — most phones** | [`SPlowy_0.3.0_android-arm64-v8a.apk`](https://github.com/specialaxe2/SPlowy/releases/download/v0.3.0/SPlowy_0.3.0_android-arm64-v8a.apk) | 30.4 MB | [v0.3.0](https://github.com/specialaxe2/SPlowy/releases/tag/v0.3.0) |
+| **Android — older 32-bit devices** | [`SPlowy_0.3.0_android-armeabi-v7a.apk`](https://github.com/specialaxe2/SPlowy/releases/download/v0.3.0/SPlowy_0.3.0_android-armeabi-v7a.apk) | 28.3 MB | [v0.3.0](https://github.com/specialaxe2/SPlowy/releases/tag/v0.3.0) |
+| **Android — any device** | [`SPlowy_0.3.0_android-universal.apk`](https://github.com/specialaxe2/SPlowy/releases/download/v0.3.0/SPlowy_0.3.0_android-universal.apk) | 87.6 MB | [v0.3.0](https://github.com/specialaxe2/SPlowy/releases/tag/v0.3.0) |
 
-The previous Windows installer, `SPlowy_Setup_0.1.0_x64.exe`, stays available on
-its own release page ([v0.1.0](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.1.0)).
-It is version 0.1.0 and does not include the metadata editor.
+The previous releases — Windows `v0.2.0-windows` and `v0.1.0`, and Android
+`v0.2.0-android` — stay available on the
+[releases page](https://github.com/specialaxe2/SPlowy/releases). Their files,
+sizes and checksums are listed in [RELEASES.md](RELEASES.md).
 
 ### Which download should I choose?
 
-* **On a Windows PC:** download `SPlowy_0.2.0.7_x64.msix`. It is a signed Windows
-  app package. Before the first install, Windows must trust the SPlowy
-  Development certificate included in the package signature. The steps are in
-  [INSTALLATION.md](INSTALLATION.md#windows-installation).
-* **On an Android phone or tablet:** download
-  `SPlowy_0.2.0_android-arm64-v8a.apk`. It is the smaller file and works on
-  almost every phone made since 2017. If your device is an older 32-bit phone,
-  use the `armeabi-v7a` file. If you are not sure which one your device needs,
-  use the `universal` file: it contains every version and installs everywhere,
-  but it is a larger download.
+* **On a Windows PC:** download `SPlowy_0.3.0.8_x64.msix`. It is a signed Windows app
+  package. Before the first install, Windows must trust the self-signed SPlowy
+  Development certificate used for the signature. The public certificate
+  `SPlowy-Development.cer` is attached to the release; the trust steps are in
+  [INSTALLATION.md](INSTALLATION.md#windows-installation). `SPlowy_Setup_0.3.0_x64.exe` is
+  the alternative Inno Setup installer, signed with the same self-signed
+  certificate. It can be installed per user without administrator rights.
+* **On an Android phone or tablet:** download `SPlowy_0.3.0_android-arm64-v8a.apk`. It is the
+  smaller file and works on almost every phone made since 2017. If your device
+  is an older 32-bit phone, use the `armeabi-v7a` file. If you are not sure which
+  one your device needs, use the `universal` file: it contains every version and
+  installs everywhere, but it is a larger download.
 * When you are not sure, the **universal** APK always works.
 
 SPlowy needs **Android 7.0 (API 24) or later** on Android, and **Windows 10
@@ -73,7 +80,27 @@ manager. Allow installation from that source only after you have checked that
 you downloaded the file from the official releases page above and that its
 SHA-256 checksum matches the release notes. Do not turn off security warnings
 for other apps or files. See [INSTALLATION.md](INSTALLATION.md#android-installation)
-for the steps.
+for the steps. Version 0.3.0 uses a dedicated self-signed release key, so Android
+may report a signature conflict when installing over 0.2.0; uninstall the older
+version first if that happens.
+
+## What is new in 0.3.0
+
+* **Faster Manual Mix engine and waveform analysis.** The native limiter now uses
+  a monotonic-deque sliding-window minimum (measured 3.58x faster limiter
+  processing), and WAV peak extraction measured about 25–29% faster. PCM output
+  remained bit-identical and there are no intentional audio-quality reductions.
+* **Playlist Manual Mix (Windows only).** Build a playlist-wide mix with N−1
+  saved transitions, independent outgoing fade-out and incoming fade-in
+  envelopes, Linear, Equal Power and Pure Track curves, independent waveform
+  positions, and 4, 8 or 16-bar viewports. Saved transitions run during normal
+  playlist playback and match Preview. Manual Mix is not available on Android.
+* **Database schema v10.** Older v9 databases that were missing the
+  waveform-position columns are repaired automatically. Existing saved
+  transitions are preserved.
+
+See [RELEASES.md](RELEASES.md) and the release notes for the full list, checksums
+and known limitations.
 
 ## Getting started
 
@@ -306,9 +333,11 @@ lookups you turn on yourself. See [PRIVACY.md](PRIVACY.md).
 
 SPlowy is a private, actively developed project.
 
-* **Windows:** version 0.2.0 (build 7) is the current public release. The
-  older 0.1.0 installer remains available on its release page.
-* **Android:** version 0.2.0 (build 7) is the first public Android release.
+* **Windows:** version 0.3.0 (build 8) is the current public release. The
+  previous 0.2.0-windows and 0.1.0 releases remain available on their release
+  pages.
+* **Android:** version 0.3.0 (build 8) is the current public release. The
+  previous 0.2.0-android release remains available.
 * There is **no update schedule.** The project does not promise regular
   releases, and this page will not pretend otherwise.
 * The application source code is **not** published. This repository holds the

@@ -85,7 +85,7 @@ accident.
 ### Rate and identity
 
 Requests are sent at the documented MusicBrainz rate of about one per second.
-The request identifies the app with the User-Agent `SPlowy/0.2.0
+The request identifies the app with the User-Agent `SPlowy/0.3.0
 (https://github.com/specialaxe2/SPlowy)`. It does not include a device ID,
 account or installation ID.
 
