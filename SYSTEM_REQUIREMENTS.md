@@ -11,7 +11,7 @@ none of those is announced.
 | --- | --- | --- |
 | Operating system | **Windows 10 version 2004 (build 19041) or later**, or **Windows 11** | **Android 7.0 (API 24) or later** |
 | Processor | **x64** (64-bit Intel or AMD). ARM64 is not supported. | **arm64-v8a** (almost all phones since about 2017), **armeabi-v7a** (older 32-bit phones) or **x86_64** (mostly emulators). The universal APK works on all three. |
-| Download | `SPlowy_0.2.0.7_x64.msix`, 19.2 MB (needs the SPlowy Development certificate trusted once) | APK: about 31.6 MB for arm64-v8a, 29.4 MB for armeabi-v7a, 91.1 MB for universal |
+| Download | `SPlowy_0.3.0.8_x64.msix`, 19.5 MB (needs the SPlowy Development certificate trusted once), or `SPlowy_Setup_0.3.0_x64.exe`, 15.2 MB | APK: about 30.4 MB for arm64-v8a, 28.3 MB for armeabi-v7a, 87.6 MB for universal |
 | Display | 1280 × 720 or larger recommended. The window adapts between a compact and a wide layout. | Any phone or tablet screen; the app adapts to the screen size. |
 | Free disk space | A small amount for the app (tens of MB) plus room for the artwork cache | About 40 MB for the app plus room for the artwork cache |
 | Audio output | Any Windows audio output device | The device speaker, headphones, Bluetooth or USB audio output |

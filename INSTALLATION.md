@@ -4,7 +4,7 @@ SPlowy is available for **Windows PC** and **Android**.
 
 The only official download location is:
 
-**<https://github.com/specialaxe2/SPlowy-Downloads/releases>**
+**<https://github.com/specialaxe2/SPlowy/releases>**
 
 Do not download SPlowy from a file-sharing site, a mirror or a search advert. A
 build from an unknown source can be changed by someone else.
@@ -22,22 +22,25 @@ connection. SPlowy is free to use and will stay free.
 
 ### 1. Download
 
-1. Open the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases).
-2. Open the **Windows** release, **v0.2.0-windows**.
-3. Download `SPlowy_0.2.0.7_x64.msix` (19.2 MB).
+1. Open the [releases page](https://github.com/specialaxe2/SPlowy/releases).
+2. Open release **v0.3.0**.
+3. Download `SPlowy_0.3.0.8_x64.msix` (19.5 MB) or the alternative installer
+   `SPlowy_Setup_0.3.0_x64.exe` (15.2 MB).
 
-The release notes list the exact size and SHA-256 checksum of the package.
+The release notes and [RELEASES.md](RELEASES.md) list the exact sizes and
+SHA-256 checksums.
 
-The previous Windows installer `SPlowy_Setup_0.1.0_x64.exe` stays available on
-the [v0.1.0](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.1.0)
-release page. It is version 0.1.0 and has no metadata editor.
+The previous Windows releases `v0.2.0-windows` and
+[v0.1.0](https://github.com/specialaxe2/SPlowy/releases/tag/v0.1.0) stay
+available on their release pages.
 
 ### 2. Trust the signing certificate
 
-The package is signed with the self-signed **SPlowy Development** certificate
-(`CN=SPlowy Development`). Windows installs an MSIX package only when that
-certificate is trusted in the machine's certificate store. Do this once on the
-PC, as an administrator:
+Both Windows downloads are signed with the self-signed **SPlowy Development**
+certificate (`CN=SPlowy Development`). The public certificate
+`SPlowy-Development.cer` is attached to the release. Windows installs an MSIX
+package only when that certificate is trusted in the machine's certificate
+store. Do this once on the PC, as an administrator:
 
 1. Put the public certificate file `SPlowy-Development.cer` on the PC.
 2. In an administrator PowerShell window, run:
@@ -47,25 +50,32 @@ PC, as an administrator:
 
 ### 3. Install
 
-1. Double-click `SPlowy_0.2.0.7_x64.msix` and choose **Install**.
+1. Double-click `SPlowy_0.3.0.8_x64.msix` and choose **Install**.
    Or, in PowerShell, run:
    ```
-   Add-AppxPackage -Path SPlowy_0.2.0.7_x64.msix
+   Add-AppxPackage -Path SPlowy_0.3.0.8_x64.msix
    ```
 2. Start **SPlowy** from the Start menu.
 
-The package identity is `SPlowy.Desktop` and the package version is `0.2.0.7`.
+The package identity is `SPlowy.Desktop` and the package version is `0.3.0.8`.
+
+**Alternative Windows installer:** double-click `SPlowy_Setup_0.3.0_x64.exe` and follow
+the wizard. It installs per user by default, needs no administrator rights, and
+writes to `%LOCALAPPDATA%\Programs\SPlowy`. Because it is signed with a
+self-signed certificate, Windows SmartScreen may show an unknown-publisher
+warning; choose **More info → Run anyway** if you downloaded the file from the
+official release page and its checksum matches.
 
 To check the checksum, open a Command Prompt and run:
 
 ```
-certutil -hashfile SPlowy_0.2.0.7_x64.msix SHA256
+certutil -hashfile SPlowy_0.3.0.8_x64.msix SHA256
 ```
 
 ### What the package does
 
 * It installs SPlowy as a Windows app package with the identity
-  `SPlowy.Desktop` and version `0.2.0.7`.
+  `SPlowy.Desktop` and version `0.3.0.8`.
 * It adds **SPlowy** to the Start menu and to **Settings → Apps → Installed apps**.
 * It does not open a browser, install a service, add a startup entry, or change
   file associations.
@@ -105,7 +115,7 @@ them.
 
 There is no automatic update service.
 
-1. Check the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases)
+1. Check the [releases page](https://github.com/specialaxe2/SPlowy/releases)
    when you want a newer version.
 2. Install the newer `.msix`. It has the same identity (`SPlowy.Desktop`) and a
    higher version, so Windows replaces the old version in place.
@@ -159,22 +169,22 @@ releases page. It is not on Google Play.
 * Android **7.0 (API 24) or later**.
 * One of these processor types:
   * **arm64-v8a** — almost every phone made since about 2017. Use
-    `SPlowy_0.2.0_android-arm64-v8a.apk`.
+    `SPlowy_0.3.0_android-arm64-v8a.apk`.
   * **armeabi-v7a** — older 32-bit phones. Use
-    `SPlowy_0.2.0_android-armeabi-v7a.apk`.
+    `SPlowy_0.3.0_android-armeabi-v7a.apk`.
   * **x86_64** — mostly emulators. Use the
-    `SPlowy_0.2.0_android-universal.apk` file.
+    `SPlowy_0.3.0_android-universal.apk` file.
 * If you do not know which processor your device has, use
-  `SPlowy_0.2.0_android-universal.apk`. It works on every supported device.
+  `SPlowy_0.3.0_android-universal.apk`. It works on every supported device.
 
 Do not use an Android version of SPlowy from any other site.
 
 ### 2. Download the APK
 
 1. On your Android device, open
-   <https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android>.
+   <https://github.com/specialaxe2/SPlowy/releases/tag/v0.3.0>.
 2. Under **Assets**, tap the APK you need (usually
-   `SPlowy_0.2.0_android-arm64-v8a.apk`).
+   `SPlowy_0.3.0_android-arm64-v8a.apk`).
 3. Wait until the download finishes. Do not install a partial file.
 
 The release notes list the exact size and SHA-256 checksum of each APK. To check
@@ -182,7 +192,7 @@ the file on a Windows PC, connect the phone or copy the APK over, then run in a
 Command Prompt:
 
 ```
-certutil -hashfile SPlowy_0.2.0_android-arm64-v8a.apk SHA256
+certutil -hashfile SPlowy_0.3.0_android-arm64-v8a.apk SHA256
 ```
 
 The value must match the SHA-256 in the release notes exactly.
@@ -281,8 +291,8 @@ files you picked.
 
 There is no automatic update service.
 
-1. Open the [Android release](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android)
-   page when a newer Android version is announced.
+1. Open the [releases page](https://github.com/specialaxe2/SPlowy/releases)
+   when a newer Android version is announced.
 2. Download and install the newer APK the same way as the first install.
 3. If Android installs it over the old version, your library and settings stay.
 4. If Android reports a signature conflict, uninstall the old version first.
@@ -309,9 +319,9 @@ builds started straight from the build folder, Android debug APKs or test
 builds — are not published here, are not supported, and must not be
 redistributed. They exist only to test the app on the development machine.
 
-The Windows `.msix` package on the **v0.2.0-windows** release is the published
-Windows download. It is signed with the project's SPlowy Development
-certificate; the steps above explain how to trust it.
+The Windows `.msix` package and `.exe` installer on the **v0.3.0** release are
+the published Windows downloads. They are signed with the project's self-signed
+SPlowy Development certificate; the steps above explain how to trust it.
 
 The public downloads are the files attached to the releases on
-<https://github.com/specialaxe2/SPlowy-Downloads/releases>.
+<https://github.com/specialaxe2/SPlowy/releases>.

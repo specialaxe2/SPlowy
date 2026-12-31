@@ -1,7 +1,7 @@
 # SPlowy features, explained
 
-SPlowy is available for **Windows PC** (0.2.0, build 7) and **Android** (0.2.0,
-build 7). Most features work the same on both. This guide names the platform
+SPlowy is available for **Windows PC** (0.3.0, build 8) and **Android** (0.3.0,
+build 8). Most features work the same on both. This guide names the platform
 whenever something differs, and section **G** lists what each platform does
 not do.
 
@@ -21,9 +21,9 @@ the key list only? See [KEYBOARD_SHORTCUTS.md](KEYBOARD_SHORTCUTS.md).
 
 ## Contents
 
-* **A.** Playback: play and pause, crossfade, gapless, equalizer, queue,
-  shuffle and repeat, the playback bar, the fullscreen player, Android
-  background playback
+* **A.** Playback: play and pause, crossfade, playlist Manual Mix (Windows),
+  gapless, equalizer, queue, shuffle and repeat, the playback bar, the fullscreen
+  player, Android background playback
 * **B.** Music library: sources, songs, albums, search, missing files,
   optional online identification
 * **C.** Playlists
@@ -110,6 +110,60 @@ You can also toggle crossfade with **Ctrl + Shift + C** without opening Settings
   that would not work.
 * When crossfade is on, it takes precedence over gapless at the track boundary.
   Turn crossfade off to hand the boundary back to gapless.
+* **Playlist Manual Mix is separate from this setting.** When a playlist has
+  saved Manual Mix transitions on Windows, normal playback of that playlist uses
+  the playlist's own saved fade-out/fade-in transitions and does not read or
+  change the global Crossfade setting. Other playback keeps the global setting.
+
+### Playlist Manual Mix (Windows)
+
+**What it is.** Manual Mix configures a transition for every boundary in a user
+playlist. A playlist with N songs has N−1 independent transitions, and the saved
+transitions run automatically during normal playlist playback.
+
+**What it does in SPlowy.** Open a playlist and choose **Mix**. The overview
+shows N−1 duration bars, one per adjacent song pair. Select a pair to open the
+full-screen editor with Track A (outgoing) and Track B (incoming): artwork,
+title, artist, metadata, waveform lanes, independent Fade Out and Fade In
+envelopes, an overlap window, a playback-position indicator and a prominent
+duration slider. Choose Linear, Equal Power or Pure Track for each side, drag a
+track's waveform to set its saved position, and choose a 4, 8 or 16-bar viewport.
+**Preview** plays the selected pair through the same transition-plan and
+envelope calculations as normal playback. **Save** writes all drafts atomically;
+normal playlist playback preloads the next track and executes each saved
+transition at its song boundary. Playlist entry identities stay stable across
+duplicates, reorder and removal.
+
+**Waveforms and formats.** Transition duration, envelope, position and save
+controls work for every supported format (MP3, FLAC, WAV, M4A/AAC, OGG and
+others). When real peaks are unavailable, SPlowy shows a clearly labelled
+neutral lane and uses the track timeline; it never invents samples. Waveform
+extraction runs outside the audio callback and is cached. Precise WAV peaks are
+preferred; OGG Vorbis currently uses the labelled fallback.
+
+**Why you would use it.** To shape a playlist as a continuous mix with a
+different hand-over at each boundary, without giving every boundary the same
+global crossfade length.
+
+**Available on.** Windows only. Android does not show Manual Mix and is not
+claimed to support it.
+
+**How to use it.**
+
+1. Open a user playlist (albums are not eligible) and choose **Mix**.
+2. Adjust a boundary with its duration slider in the overview, or open it.
+3. In the detailed editor, set the duration, Track A Fade Out and Track B Fade
+   In curves, optional saved positions and viewport; use **Preview** to listen to
+   that pair.
+4. Choose **Save**. Start the playlist with its normal Play button; saved
+   transitions now execute automatically at each boundary.
+5. Changes are stored per playlist and per adjacent entry pair, and survive a
+   restart. Playlist rows with no saved transition keep the transition defaults.
+
+**Limits.** Manual Mix is not an N-deck engine and does not overlap more than
+the two decks. BPM/bar navigation uses a documented reference when actual BPM is
+unavailable. Real hardware listening/soak verification was not performed for
+0.3.0.
 
 ### Gapless Playback
 
@@ -679,7 +733,7 @@ and gives the reason for anything it cannot do. Then:
 
 ### About
 
-Shows the version (`0.2.0 (build 7)` on Windows and Android), a short statement that SPlowy is a local
+Shows the version (`0.3.0 (build 8)` on Windows and Android), a short statement that SPlowy is a local
 library first, and a short statement that nothing leaves the device unless you
 turn on online identification.
 
@@ -740,6 +794,8 @@ These are real limits of the current releases, not a list of promises.
 * **No acoustic fingerprinting.** Online identification matches by text.
 * **No named user equalizer presets.** You can build a curve, but not save it
   under your own preset name.
+* **Manual Mix is Windows only.** Android playlists do not have the Manual Mix
+  editor or saved per-pair transitions.
 * **No "Liked songs" screen.** Liked tracks are stored but not shown.
 * **No duplicate finder, conversion or CD ripping.**
 * **No cloud library, account, sync or sharing.**
@@ -750,6 +806,7 @@ These are real limits of the current releases, not a list of promises.
 ### Windows only
 
 * **No background playback.** Closing the window ends playback.
+* **Manual Mix is available on Windows only.** It is not an Android feature.
 * **No Windows media keys or system media controls.**
 * **No output-device picker.** SPlowy uses the Windows default output device.
 * **Android is driven by touch and system media buttons:** the keyboard

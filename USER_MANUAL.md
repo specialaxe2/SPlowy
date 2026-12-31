@@ -1,7 +1,7 @@
 # SPlowy user manual
 
-SPlowy is available for **Windows PC** (0.2.0, build 7) and **Android** (0.2.0,
-build 7). This manual describes the Windows application in detail, then gives an
+SPlowy is available for **Windows PC** (0.3.0, build 8) and **Android** (0.3.0,
+build 8). This manual describes the Windows application in detail, then gives an
 [Android guide](#25-android-guide) with the differences and Android-only steps.
 
 New here? Start with [FIRST_STEPS.md](FIRST_STEPS.md) for a five-minute tour,
@@ -366,6 +366,46 @@ playlist's order.
 
 Open the playlist and use play, or **Shuffle**. The playlist becomes the queue.
 
+### Manual Mix (Windows)
+
+A user playlist with N songs has N−1 boundaries between neighbouring songs.
+**Mix** opens the playlist-wide Manual Mix workspace; **albums are not
+eligible**.
+
+* **Playlist overview.** Every adjacent pair has its own duration bar. Adjust a
+  bar directly, or select it to open the detailed two-track editor. All changes
+  share one draft until you choose **Save**; **Cancel** and leaving with unsaved
+  changes ask before discarding.
+* **Detailed editor.** Track A (outgoing) and Track B (incoming) each show
+  artwork, title, artist, metadata, their own waveform lane and fade envelope.
+  The central region shows both lanes, the overlap window, the preview position
+  and visually distinct envelope curves. A prominent duration slider (1–30
+  seconds) stays synchronous with the overview bar.
+* **Fade controls.** Choose the outgoing Track A **Fade Out** curve and the
+  incoming Track B **Fade In** curve separately: **Linear**, **Equal Power** or
+  **Pure Track**. These are saved per transition. Manual Mix does not read or
+  change the global **Crossfade** setting in Settings → Audio.
+* **Positions and viewport.** Drag a track's waveform or timeline to save its
+  outgoing/incoming position, and choose a 4, 8 or 16-bar viewport. When actual
+  BPM is unavailable, bar navigation uses the documented reference behaviour.
+* **Formats and waveform fallback.** Duration, envelope, position and Save
+  controls work for every supported playback format, including MP3, FLAC, WAV,
+  M4A/AAC and OGG. Real peak extraction is cached and runs outside the audio
+  callback. If peaks are unavailable, a clearly labelled neutral lane is shown
+  and the track timeline is used; no samples are invented. OGG Vorbis currently
+  uses this labelled fallback.
+* **Preview and normal playback.** **Preview** plays the selected pair through
+  the existing two-deck Manual Mix engine, suspends the normal queue and restores
+  it paused. After **Save**, normal playlist playback of that playlist preloads
+  the next track and executes each saved transition at the correct boundary,
+  using the same transition-plan and envelope calculations as Preview.
+* **Persistence.** Saved transitions are tied to stable playlist-entry
+  identities, keep playlist order, handle duplicate tracks, reorder and removal,
+  and survive a restart. Database schema v10 repairs older v9 databases that
+  were missing the waveform-position columns without deleting saved transitions.
+
+Manual Mix is **Windows only**; Android does not show it.
+
 ## 11. Albums
 
 An album in SPlowy is a collection you build. It is not read from tags, so it can
@@ -414,7 +454,9 @@ rest.
 ## 13. Gapless playback and crossfade
 
 Both live in **Settings → Audio**. Both are available on Windows because the
-Windows audio path supports them.
+Windows audio path supports them. Playlist Manual Mix transitions (Windows) are
+a separate system: they use their own saved duration and fade-out/fade-in
+envelopes and do not read this global Crossfade setting.
 
 ### Gapless playback
 
@@ -664,7 +706,7 @@ More help is in [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
 ## 22. Limits of this version
 
-These limits apply to the **Windows** version (0.2.0, build 7). The
+These limits apply to the **Windows** version (0.3.0, build 8). The
 [Android guide](#25-android-guide) lists Android differences.
 
 * **No iPhone, iPad, macOS, Linux or web version.** Available for Windows PC
@@ -682,11 +724,17 @@ These limits apply to the **Windows** version (0.2.0, build 7). The
 * **No automatic updates.**
 * **No cloud sync, account, sharing or store.**
 * **No keyboard shortcuts on Android.**
+* **Manual Mix is Windows only.** Android playlists have no Manual Mix editor or
+  saved per-pair transitions.
+* **Waveform fallback.** Precise WAV peaks are preferred; OGG Vorbis and files
+  without readable peaks use a clearly labelled neutral fallback, never invented
+  samples. BPM/bar navigation uses the documented reference when actual BPM is
+  unavailable.
 
 ## 23. Updating and removing SPlowy
 
 **Updating.** There is no automatic updater. When a newer version is published on
-the [releases page](https://github.com/specialaxe2/SPlowy-Downloads/releases),
+the [releases page](https://github.com/specialaxe2/SPlowy/releases),
 installing it replaces the old version in place. Your library is kept.
 
 **Removing.** Use **Settings → Apps → Installed apps → SPlowy → Uninstall**. The
@@ -726,7 +774,7 @@ source.
 ### Installing and first launch on Android
 
 SPlowy for Android comes as an APK from the
-[Android release](https://github.com/specialaxe2/SPlowy-Downloads/releases/tag/v0.2.0-android).
+[v0.3.0 release](https://github.com/specialaxe2/SPlowy/releases/tag/v0.3.0).
 Full steps, including the Android security warning, are in
 [INSTALLATION.md](INSTALLATION.md#android-installation).
 
